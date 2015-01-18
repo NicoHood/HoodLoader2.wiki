@@ -1,16 +1,13 @@
-**To actually use the new HoodLoader2 you have a few options**
-* a) [Upload sketches to the 328/2560 via Arduino IDE](https://github.com/NicoHood/HoodLoader2/tree/dev#how-to-upload-sketches-to-the-3282560)
-* b) [Upload sketches to the 16u2 via Arduino IDE](https://github.com/NicoHood/HoodLoader2/tree/dev#how-to-upload-sketches-to-the-16u2-via-ide)
-* c) [Upload firmwares(.hex files) to the 16u2 via Avrdude](https://github.com/NicoHood/HoodLoader2/tree/dev#how-to-flasherase-firmwares-hex-files-with-avrdude)
-
-### a) How to upload sketches to the 328/2560
+a) Upload sketches to the 328/2560
+----------------------------------
 
 Short the 16u2's reset pin twice to enter bootloader mode. You can upload your Arduino sketch like you are used to.
 You might need to check the correct Serial port in the IDE though. To start the 16u2 sketch again short reset once.
 To get Serial Debug output from the 328/2560 you also have to enter bootloader mode again.
 
 
-### b) How to upload sketches to the 16u2 via IDE
+b) Upload sketches to the 16u2 via IDE
+--------------------------------------
 
 You can now use the 16u2 as normal Arduino USB board like a Leonardo/Micro/Teensy.
 Therefore you need the HID-Project which you should have installed above.
@@ -28,7 +25,8 @@ and save the ram for other stuff if you don't need it. You also don't need the H
 
 **The workaround is no longer needed with version 2.0.1 or newer.**
 
-### c) How to flash/erase firmwares (.hex files) with avrdude
+c) Flash/erase firmwares(.hex files) with avrdude
+-------------------------------------------------
 
 If you want to upload a self compiled firmware(.hex file) from for example a LUFA project like the
 [HoodLoader1](https://github.com/NicoHood/HoodLoader) you wont be able to use DFU via Flip any more. But you can use avrdude instead:
