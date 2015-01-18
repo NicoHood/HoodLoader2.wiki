@@ -19,13 +19,3 @@ extended_fuses=0xF4
 unlock_bits=0x3F
 lock_bits=0xCF
 ```
-
-### Updating HoodLoader2 to a newer version
-
-Updating to a newer HoodLoader2 version just works like the first install.
-Upload the installation sketch and follow the instructions again.
-
-For the HID Project read the updating instructions carefully since they might change from version to version.
-Also ensure that your HoodLoader2 board definitions (the avr/ folder) is up to date when you use the newest HID-Project.
-
-**Updating to 2.0.3 just burn the new HoodLoader2.0.3, install the new drivers(for 32u2, 8u2, at90usb162 only) and update to the newest HID Project.**
