@@ -1,6 +1,9 @@
 **[Documentation (Home)](https://github.com/NicoHood/HoodLoader2/wiki)**
 * [Features/Limitations](https://github.com/NicoHood/HoodLoader2/wiki/Features-Limitations)
 * [Hardware Installation](https://github.com/NicoHood/HoodLoader2/wiki/Hardware-Installation)
+ * [Installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Installation-sketch-%28standalone-Arduino-Uno-Mega%29)
+ * [From another Arduino](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
+ * [Burning via ISP](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
 * [Software Installation](https://github.com/NicoHood/HoodLoader2/wiki/Software-Installation)
 * [How to use](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use)
 * [Uno Mega 16u2 Pinout](https://github.com/NicoHood/HoodLoader2/wiki/Arduino-Uno-Mega-16u2-Pinout)
