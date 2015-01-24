@@ -3,6 +3,8 @@ This is for advanced users who want to burn the bootloader with an external ISP 
 You can do this with your program if choice (e.g. avr-dude) or use the Arduino IDE and
 select the correct MCU, board, bootloader, programmer and hit "burn bootloader".
 
+You can either use any official ISP or [let your Arduino Uno/Mega/Leonardo/Micro/16u2 act as ISP](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP).
+
 ```
 HoodLoader2 Fuses:
 low_fuses=0xFF
