@@ -36,7 +36,8 @@ HoodLoader2at90usb162.pid.0=0x484F
 This instruction is for compiling the HoodLoader on your own with a Raspberry Pi (Debian).
 I cannot tell you how to compile Lufa with any other OS, but Google can.
 Believe me: Windows is a struggle to compile.
-**On a raspberry you can only use the older avr-gcc 4.7.2 toolchain. Please tell me how to upgrade if you know how.**
+On a raspberry you can only use the older avr-gcc 4.7.2 toolchain.
+[See this tutorial on how to get the newer 4.8.1 for raspberry pi](https://nicohood.wordpress.com/2015/01/24/installing-avr-gcc-4-8-1-and-arduino-ide-1-6-on-raspberry-pi/)
 
 For me the easiest thing is to code with my Windows PC only and compile with my Raspberry over ssh.
 I recommend creating a Windows share by right clicking your Arduino folder and hit "share".
