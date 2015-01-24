@@ -1,61 +1,13 @@
-### How to compile with a Raspberry Pi (avr-gcc 4.7.2)
+How to compile the bootloader
+=============================
 
-This instruction is for compiling the HoodLoader on your own with a Raspberry Pi (Debian).
-I cannot tell you how to compile Lufa with any other OS, but Google can.
-Believe me: Windows is a struggle to compile.
-On a raspberry you can only use the older avr-gcc 4.7.2 toolchain.
-[See this tutorial on how to get the newer 4.8.1 for raspberry pi](https://nicohood.wordpress.com/2015/01/24/installing-avr-gcc-4-8-1-and-arduino-ide-1-6-on-raspberry-pi/)
+You can compile the bootloader with a Raspberry Pi or with Ubuntu yourself. Everything you need is covered [here (avr-gcc 4.7.2 and 4.8.1 as well!)](https://nicohood.wordpress.com/2015/01/24/how-to-cross-compile-avr-programs-with-raspberry-pi/) See [this tutorial](https://nicohood.wordpress.com/2015/01/24/installing-avr-gcc-4-8-1-and-arduino-ide-1-6-on-raspberry-pi/) on how to get the newer 4.8.1 for raspberry pi
 
-For me the easiest thing is to code with my Windows PC only and compile with my Raspberry over ssh.
-I recommend creating a Windows share by right clicking your Arduino folder and hit "share".
-Then mount this share with your Raspberry like this:
-``` bash
-$ cd Desktop
-$ mkdir Arduino
+HoodLoader2.0.3 compiles with 3958(+2 for Mega) bytes with avr-gcc 4.7.2
+and with 3908(+2 for Mega) bytes with avr-gcc 4.8.1.
 
-#Test mounting:
-sudo mount -t cifs -o username=yourusername,password=yourpass,nounix,noserverino //YOUR-PC-NAME/Arduino Arduino
-
-#run it automated at startup. If not connected this can cause a long timeout.
-sudo nano /etc/fstab
-//YOUR-PC-NAME/Arduino /home/pi/Desktop/Arduino cifs username=yourusername,password=yourpass,nounix,noserverino 0 0
-```
-
-You need to install the gcc-avr toolchain, avr-libc and compile with:
-``` bash
-$ sudo apt-get install gcc-avr avr-libc
-$ cd Desktop/Arduino/HoodLoader
-$ sudo make clean
-$ sudo make
-```
-
-**HoodLoader2.0.3 compiles with 3958(+2 for Mega) bytes with a Raspberry Pi.**
-
-### How to compile with Ubuntu (avr-gcc 4.8.1)
-
-On Ubuntu you can use the newer toolchain which saves ~50 bytes of memory.
-
-You need to install the gcc-avr toolchain, avr-libc and compile with:
-``` bash
-$ sudo add-apt-repository ppa:pmjdebruijn/gcc-avr-release
-$ sudo apt-get update
-$ sudo apt-cache search gcc-avr
-$ sudo apt-get install gcc-avr avr-libc git
-$ avr-gcc -v
-$ cd Desktop
-$ mkdir Arduino
-$ cd Arduino
-$ git clone https://github.com/NicoHood/HoodLoader2.git
-$ cd HoodLoader2
-$ sudo make clean
-$ sudo make
-```
-
-[Package information](https://launchpad.net/~pmjdebruijn/+archive/ubuntu/gcc-avr-release)
-
-**HoodLoader2.0.3 compiles with 3908(+2 for Mega) bytes with this toolchain.**
-
-### USB PID/VID
+USB PID/VID
+===========
 
 The HoodLoader2 itself uses the official Arduinos VID and PID.
 The HID Project and the board definition files uses a special PID but this has nothing to do with the bootloader itself.
@@ -76,7 +28,8 @@ HoodLoader2atmega8u2.pid.0=0x484E
 HoodLoader2at90usb162.pid.0=0x484F
 ```
 
-### Changes to the Atmega Bootloader Programmer
+Changes to the Atmega Bootloader Programmer
+===========================================
 
 To upload the HoodLoader2 I used a modification of Nick Gammon's Atmega Bootloader Programmer.
 Instructions can be found [here](http://www.gammon.com.au/forum/?id=11635).
