@@ -63,6 +63,8 @@ To check if the installation worked fine you may check your device like that in 
 
 ![version](pictures/version.png)
 
+If the installation is not working correct, double check all wires. As written above, some china Arduinos have 180 degree flipped ISP header for the 16u2. Try to rearrange the wires and upload again.
+
 You may **remove all wires now**, they are not needed anymore once the HoodLoader2 is flashed.
 Normally you don't need to do this again, maybe if there is a new HoodLoader2 version.
 
