@@ -1,36 +1,3 @@
-
-### Changes to the Atmega Bootloader Programmer
-
-To upload the HoodLoader2 I used a modification of Nick Gammon's Atmega Bootloader Programmer.
-Instructions can be found [here](http://www.gammon.com.au/forum/?id=11635).
-
-One of the change was to add new bootloader files. You can convert your hex file as described with Nick's Lua script.
-One thing to add is the address of the 16u2 in the end_addresses array (line 16). The new .lua script is also in the repository now.
-
-You need to download the MUSHclient as described in his instructions.
-He provides a simple, [ready to use zip file](http://www.gammon.com.au/downloads/dlmushclient.htm).
-
-### USB PID/VID
-
-The HoodLoader2 itself uses the official Arduinos VID and PID.
-The HID Project and the board definition files uses a special PID but this has nothing to do with the bootloader itself.
-
-```
-#define LUFA_VID					0x03EB
-#define LUFA_PID					0x204A
-
-#define ARDUINO_VID					0x2341
-#define ARDUINO_UNO_PID				0x0043 // R3 (0001 R1)
-#define ARDUINO_MEGA_PID			0x0042 // R3 (0010 R1)
-#define ARDUINO_MEGA_ADK_PID		0x0044 // R3 (003F R1)
-
-HoodLoader2atmega16u2.vid.0=0x2341
-HoodLoader2atmega16u2.pid.0=0x484C
-HoodLoader2atmega32u2.pid.0=0x484D
-HoodLoader2atmega8u2.pid.0=0x484E
-HoodLoader2at90usb162.pid.0=0x484F
-```
-
 ### How to compile with a Raspberry Pi (avr-gcc 4.7.2)
 
 This instruction is for compiling the HoodLoader on your own with a Raspberry Pi (Debian).
@@ -87,3 +54,35 @@ $ sudo make
 [Package information](https://launchpad.net/~pmjdebruijn/+archive/ubuntu/gcc-avr-release)
 
 **HoodLoader2.0.3 compiles with 3908(+2 for Mega) bytes with this toolchain.**
+
+### USB PID/VID
+
+The HoodLoader2 itself uses the official Arduinos VID and PID.
+The HID Project and the board definition files uses a special PID but this has nothing to do with the bootloader itself.
+
+```
+#define LUFA_VID					0x03EB
+#define LUFA_PID					0x204A
+
+#define ARDUINO_VID					0x2341
+#define ARDUINO_UNO_PID				0x0043 // R3 (0001 R1)
+#define ARDUINO_MEGA_PID			0x0042 // R3 (0010 R1)
+#define ARDUINO_MEGA_ADK_PID		0x0044 // R3 (003F R1)
+
+HoodLoader2atmega16u2.vid.0=0x2341
+HoodLoader2atmega16u2.pid.0=0x484C
+HoodLoader2atmega32u2.pid.0=0x484D
+HoodLoader2atmega8u2.pid.0=0x484E
+HoodLoader2at90usb162.pid.0=0x484F
+```
+
+### Changes to the Atmega Bootloader Programmer
+
+To upload the HoodLoader2 I used a modification of Nick Gammon's Atmega Bootloader Programmer.
+Instructions can be found [here](http://www.gammon.com.au/forum/?id=11635).
+
+One of the change was to add new bootloader files. You can convert your hex file as described with Nick's Lua script.
+One thing to add is the address of the 16u2 in the end_addresses array (line 16). The new .lua script is also in the repository now.
+
+You need to download the MUSHclient as described in his instructions.
+He provides a simple, [ready to use zip file](http://www.gammon.com.au/downloads/dlmushclient.htm).
