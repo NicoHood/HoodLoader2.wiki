@@ -8,7 +8,7 @@
 * Getting started
  * [How to use reset](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset)
  * [Uploading programs](https://github.com/NicoHood/HoodLoader2/wiki/Uploading-programs)
- * [Uno Mega 16u2 Pinout](https://github.com/NicoHood/HoodLoader2/wiki/Arduino-Uno-Mega-16u2-Pinout)
+ * [Uno/Mega 16u2 Pinout](https://github.com/NicoHood/HoodLoader2/wiki/Arduino-Uno-Mega-16u2-Pinout)
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ)
 * [Known Bugs](https://github.com/NicoHood/HoodLoader2/wiki/Known-Bugs)
 
