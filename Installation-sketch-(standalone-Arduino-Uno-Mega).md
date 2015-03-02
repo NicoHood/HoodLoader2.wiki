@@ -57,6 +57,8 @@ Connect pin 7 with ground to flash the HoodLoader2 if your serial port does not 
 
 Your USB device will disconnect and the 328/2560 will flash the new bootloader.
 
+For more help have a look [here](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ).
+
 #### 4. Check bootloader installation
 Now your Arduino should be flashed with the new bootloader.
 To check your HoodLoader2 installation [read on here](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation).
