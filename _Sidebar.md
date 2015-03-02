@@ -1,9 +1,9 @@
 **[Documentation (Home)](https://github.com/NicoHood/HoodLoader2/wiki)**
 * [Features/Limitations](https://github.com/NicoHood/HoodLoader2/wiki/Features-Limitations)
 * [Hardware Installation](https://github.com/NicoHood/HoodLoader2/wiki/Hardware-Installation)
- * [Installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Installation-sketch-%28standalone-Arduino-Uno-Mega%29)
- * [From another Arduino](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
- * [Burning via ISP](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
+ * a) [Installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Installation-sketch-%28standalone-Arduino-Uno-Mega%29)
+ * b) [From another Arduino](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
+ * c) [Burning via ISP](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
  * [Verify Installation](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation)
  * [Update HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/Updating-HoodLoader2-to-a-newer-version)
 * [Software Installation](https://github.com/NicoHood/HoodLoader2/wiki/Software-Installation)
