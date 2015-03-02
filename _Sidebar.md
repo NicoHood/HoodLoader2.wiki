@@ -1,5 +1,5 @@
 **[Documentation (Home)](https://github.com/NicoHood/HoodLoader2/wiki)**
-* [The idea of HL2](https://github.com/NicoHood/HoodLoader2/wiki/Understanding-the-Idea-of-HoodLoader2)
+* [The Idea of HL2](https://github.com/NicoHood/HoodLoader2/wiki/Understanding-the-Idea-of-HoodLoader2)
 * [Features/Limitations](https://github.com/NicoHood/HoodLoader2/wiki/Features-Limitations)
 * [Hardware Installation](https://github.com/NicoHood/HoodLoader2/wiki/Hardware-Installation)
  * a) [Installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Installation-sketch-%28standalone-Arduino-Uno-Mega%29)
