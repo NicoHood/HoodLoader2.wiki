@@ -14,3 +14,4 @@ or [contact](https://nicohood.wordpress.com/about/) me for any questions!
 It might happen that the name doesnt change after installation. This is a problem of your OS.
 Someone reported to me that he had to restart his VM with Windows 8 in order to get the correct name.
 try to replug the device and restart the PC. Try to switch the USB Port as well.
+You can check your version of HL2 [here](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation).
