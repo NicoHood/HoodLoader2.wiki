@@ -1,6 +1,6 @@
 ##### Installation sketch fails to burn bootloader
 Read the installing instructions carefully, double check connections and __don't panic__!
-If you have an unofficial board your ISP header (those 6 pins) might be [flipped 180 degree]().
+If you have an unofficial board your ISP header (those 6 pins) might be [flipped 180 degree](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header).
 Also ensure to add a **100nF capacitor**, nothing less than 100nF!
 ![installation-sketch-fail](pictures/installation-sketch-fail.png)
 
