@@ -8,6 +8,8 @@ You can install the proper (unsigned) driver from the .inf file or as an alterna
 The driver file is named *HoodLoader2.inf*. Also see [this tutorial](http://arduino.cc/en/guide/windows) on how to install the drivers (right click the .inf file and hit install).
 [How to install drivers for Windows 8/8.1](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8).
 
+![Driver installation](pictures/InstallDriver.png)
+
 If you don't want to install the unsigned driver, you can also install the [Teensy driver](https://www.pjrc.com/teensy/serial_install.exe) which works for every USB Serial device.
 It will then show up as Teensy USB-Serial and not as HoodLoader2 in the device manager. If you have both drivers installed it will show up as HoodLoader2.
 The Teensy driver recognizes any CDC USB device as Teensy USB Serial if no other driver is installed. This might be usefull if you plan to change the PID/VID for developing.
