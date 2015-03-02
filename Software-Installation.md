@@ -32,4 +32,5 @@ If you update the HID Project files also ensure you have the newest HoodLoader2 
 
 For your interest you can also use this (somehow outdated) [older USB-Core](https://www.mattairtech.com/index.php/development-boards/mt-db-u1.html) with Lufa from Mattairtech.
 
-You should now have installed the bootloader itself, drivers, HL2 board definitions and HID Project. Read on how to use the bootloader and upload programs.
+You should now have installed the bootloader itself, drivers, HL2 board definitions and HID Project.
+Continue reading with the [getting started page](https://github.com/NicoHood/HoodLoader2/wiki/Getting-started).
