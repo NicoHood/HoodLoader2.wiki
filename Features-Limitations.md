@@ -30,7 +30,7 @@ So in bootloader mode your Arduino acts like its used to (except baud 57600).
 **Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
 and some online shops even sell the bigger 32u2 (I've got two of them :D).
 
-**16u2 features on a normal Uno/Mega R3:**
+**[16u2 features](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:**
 * 16kb flash (minus 4kb for the HoodLoader2) (8 for a 8u2, 32 for a 32u2)
 * 500 bytes Ram 8u2 and 16u2 (1000 bytes Ram for a 32u2)
 * 500 bytes EEPROM 8u2 and 16u2 (1000 bytes EEPROM for a 32u2)
