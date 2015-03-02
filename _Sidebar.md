@@ -6,12 +6,12 @@
  * b) [From another Arduino](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
  * c) [Burning via ISP](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
  * [Verify Installation](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation)
- * [Update HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/Updating-HoodLoader2-to-a-newer-version)
 * [Software Installation](https://github.com/NicoHood/HoodLoader2/wiki/Software-Installation)
 * Getting started
  * [How to use reset](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset)
  * [Uploading programs](https://github.com/NicoHood/HoodLoader2/wiki/Uploading-programs)
  * [Uno/Mega 16u2 Pinout](https://github.com/NicoHood/HoodLoader2/wiki/Arduino-Uno-Mega-16u2-Pinout)
+* [Update HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/Updating-HoodLoader2-to-a-newer-version)
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ)
 * [Known Bugs](https://github.com/NicoHood/HoodLoader2/wiki/Known-Bugs)
 
