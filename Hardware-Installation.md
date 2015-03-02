@@ -11,3 +11,7 @@ and you need a second working Arduino to burn the bootloader again. Normally thi
 * [a) Burn it with the main MCU (328/2560) on a standalone Arduino Uno/Mega](https://github.com/NicoHood/HoodLoader2/wiki/Installation-sketch-%28standalone-Arduino-Uno-Mega%29)
 * [b) Burn it from any other Arduino with the installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
 * [c) Burn with an ISP (advanced users)](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
+
+| a) | b) and c)|
+|---|---|
+|[[pictures/connections.jpg | width = 300px ]]|[[pictures/ArduinoISP.jpg | width = 300px ]]|
