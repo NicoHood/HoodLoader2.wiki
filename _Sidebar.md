@@ -4,6 +4,7 @@
  * [Installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Installation-sketch-%28standalone-Arduino-Uno-Mega%29)
  * [From another Arduino](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
  * [Burning via ISP](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
+ * [Verify Installation](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation)
 * [Software Installation](https://github.com/NicoHood/HoodLoader2/wiki/Software-Installation)
 * Getting started
  * [How to use reset](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset)
