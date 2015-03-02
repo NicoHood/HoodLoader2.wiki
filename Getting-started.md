@@ -17,12 +17,11 @@ Here is a comparison of both MCUs:
 |---|---|
 | 8u2/16u2/32u2 | 328 Uno, 2560 Mega |
 | USB Functions | NO USB Functions |
+| Not shield compatible | Shield compatible |
 | CDC Serial (USB), HW Serial1 | HW Serial0 (1, 2, 3 Mega) |
-| 7 I/O Pins | A lot I/O Pins |
+| up to 7 I/O Pins | A lot I/O Pins |
 | 500b/500b/1kb ram | 2kb ram Uno, 8kb ram Mega |
 | 8kb/16kb/32kb flash | 32kb flash Uno, 256kb flash Mega |
-
-
 
 You could see it this way:
 The USB MCU is an independent smaller version of the Arduino Leonardo (less ram, flash, pins etc).
@@ -31,7 +30,9 @@ And the I/O MCU is just the one you used before.
 So what we are doing here is to program the USB MCU separately with custom code.
 Both of them are running **independent** from each other.
 If you are uploading USB stuff to the USB MCU you cannot blink the LED on pin 13 of the I/O MCU within the same sketch.
-You'd have to upload and compile two different programs for two different MCUs and [switch to bootloader mode again.](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset)
+You'd have to upload and compile two different programs for two different MCUs and [switch to bootloader mode again](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset).
+
+![2Programs](pictures/2Program.png)
 
 Therefore you cannot simply control the USB functions of the USB MCU from the I/O MCU.
 But I guess you want to! You may implement your own connection protocol.
