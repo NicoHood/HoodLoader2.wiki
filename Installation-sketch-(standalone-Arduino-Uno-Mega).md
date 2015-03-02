@@ -7,9 +7,10 @@ In this case the 328/2560 acts as ISP with a the HoodLoader2.hex preloaded in PR
 
 #### 1. Prepare your Arduino
 First remove __all__ hardware/wires/usb-cable from your Arduino to ensure nothing is messing up the upload.
+Never change wires when the devices are powered! 
 Connect all wires like in the picture below. Double check connections!
 
-Note: It might be possible that your ICSP header of the 16u2 is flipped 180 degrees on some unofficial boards.
+Note: It might be possible that your ICSP header of the 16u2 is [flipped 180 degrees](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header( on some unofficial boards.
 
 The 100nF Capacitor is needed to prevent the 328/2560 from not being reset.
 Only plug it in __after__ the sketch is uploaded to the 16u2, you will see a note later in the instruction.
