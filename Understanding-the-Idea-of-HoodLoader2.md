@@ -3,7 +3,7 @@ You are using **two** MCUs. Have a look at this picture:
 
 ![HoodLoader2](pictures/header.jpg)
 
-I will call them I/O MCU (328/2560) and USB MSU (16u2).
+I will call them **I/O MCU** (328/2560) and **USB MCU** (16u2).
 The I/O MCU is the one you always used before. You can attach shields etc.
 The USB MCU is normally used for the USB-Serial communication and not touched by the user.
 Noone of the Arduino team intended to use it the way I do with HoodLoader2.
