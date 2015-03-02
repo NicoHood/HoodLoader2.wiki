@@ -1,7 +1,9 @@
 ###TODO
 
 When using HoodLoader2 you have to keep one thing in mind:
-You are using **two** MCUs.
+You are using **two** MCUs. Have a look at this picture:
+
+![HoodLoader2](pictures/header.jpg)
 
 I will call them I/O MCU (328/2560) and USB MSU (16u2).
 The I/O MCU is the one you always used before. You can attach shields etc.
