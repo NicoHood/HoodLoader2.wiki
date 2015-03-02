@@ -1,11 +1,22 @@
-**Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
-and some online shops even sell the bigger 32u2 (I've got two of them :D).
+HoodLoader2 is a __bootloader__ not a firmware. It replaces the DFU bootloader with a CDC bootloader + USB-Serial.
 
-**HoodLoader2 functions:**
-* CDC Bootloader for the 16u2 (to upload .hex files via avr-dude/Arduino IDE)
-* USB-Serial programming of the 328/2560
+The main advantage is to **flash the 16u2 with the Arduino IDE**.
+HoodLoader2 comes with full Arduino compatible USB-Core (see [HID Project](https://github.com/NicoHood/HID))
+to create your very own custom programs with the normally unused 16u2 USB chip.
+
+**The USB-Serial bridges allows to reprogram the 328/2560.**
+So in bootloader mode your Arduino acts like its used to (except baud 57600).
+
+**See [HID Project](https://github.com/NicoHood/HID) for the Arduino IDE core files/examples.**
+
+**HoodLoader2 features:**
+* Bootloader features:
+ * CDC Bootloader for the 16u2 (to upload .hex files via avr-dude/Arduino IDE)
+ * USB-Serial programming of the 328/2560
+ * Improved reset features (watchdog reset, double tab reset)
 * No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega drivers)
 * Self flashing sketch to burn the HoodLoader2 to the 16u2 (modified version from Nick Gammon)
+* Software integration for the [HID Project](https://github.com/NicoHood/HID)
 
 **[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):**
 * Arduino IDE integration + programming with the 16u2 (USB-Core)
@@ -15,6 +26,9 @@ and some online shops even sell the bigger 32u2 (I've got two of them :D).
 * IDE example USB-Serial demo (equal to original firmware)
 * IDE example sketch for 16u2 - 328/2560 communication (HoodLoader1 technique)
 * Newer features are listed in the HID Project page itself.
+
+**Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
+and some online shops even sell the bigger 32u2 (I've got two of them :D).
 
 **16u2 features on a normal Uno/Mega R3:**
 * 16kb flash (minus 4kb for the HoodLoader2) (8 for a 8u2, 32 for a 32u2)
@@ -36,16 +50,3 @@ and some online shops even sell the bigger 32u2 (I've got two of them :D).
 |:----------------|:--------------------------------------------|:-----------------------|
 | Before          | DFU Bootloader (via Flip)                   | USB-Serial Firmware    |
 | After           | HoodLoader2 (CDC Bootloader + USB-Serial)   | Custom Sketch/Firmware |
-
-HoodLoader2 is a __Bootloader__ not a firmware. It replaces the DFU bootloader with a CDC bootloader.
-**You wont be able to flash any hex file with [Flip](http://www.atmel.com/tools/flip.aspx) any more.**
-But this gives us the option to use avr-dude to flash the 16u2 with custom firmware.
-
-The main advantage is to **flash the 16u2 with the Arduino IDE**.
-HoodLoader2 comes with full Arduino compatible USB-Core (see [HID Project](https://github.com/NicoHood/HID))
-to create your very own custom programs with the normally unused 16u2 USB chip.
-
-**The USB-Serial bridges allows to reprogram the 328/2560.**
-So in bootloader mode your Arduino acts like its used to (except baud 57600).
-
-**See [HID Project](https://github.com/NicoHood/HID) for the Arduino IDE core files/examples.**
