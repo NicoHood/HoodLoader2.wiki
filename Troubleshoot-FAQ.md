@@ -1,8 +1,13 @@
 ##### Installation sketch fails to burn bootloader
 Read the installing instructions carefully, double check connections and __don't panic__!
-If you have an unofficial board your ISP header (those 6 pins) might be **flipped 180 degree**.
+If you have an unofficial board your ISP header (those 6 pins) might be [flipped 180 degree]().
 Also ensure to add a **100nF capacitor**, nothing less than 100nF!
 ![installation-sketch-fail](pictures/installation-sketch-fail.png)
+
+##### Flipped ISP header
+If you have an unofficial board your ISP header (those 6 pins) might be **flipped 180 degrees**.
+Try to reconnect the wires 180 degrees flipped.
+Have a closer look at the traces and ensure you don't short any wires!
 
 ![Flip180](pictures/Flip180.jpg)
 
