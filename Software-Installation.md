@@ -1,5 +1,5 @@
 You can now use the 16u2 as normal Arduino USB board like a Leonardo/Micro/Teensy with the Arduino IDE.
-Therefore you still need to get some software and install it properly. Arduino IDE 1.5.8 or higher is recommended.
+Therefore you need to get some software and install it properly. Arduino IDE 1.6 or higher is recommended.
 
 ##### 1. CDC Driver installation (Windows only):
 You have to install new drivers since it will conflict with the official drivers due to new USB functions (it will use a different PID/VID).
