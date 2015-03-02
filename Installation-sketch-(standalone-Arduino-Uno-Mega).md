@@ -58,17 +58,9 @@ Connect pin 7 with ground to flash the HoodLoader2 if your serial port does not 
 Your USB device will disconnect and the 328/2560 will flash the new bootloader.
 
 #### 4. Check bootloader installation
-Now your Arduino should be flashed with the new bootloader. If its not correctly installed read the instructions carefully and try again.
-To check if the installation worked fine you may check your device like that in "Devices and Printers" for Windows:
-
-![version](pictures/version.png)
-
-If the installation is not working correct, double check all wires. As written above, some china Arduinos have 180 degree flipped ISP header for the 16u2. Try to rearrange the wires and upload again.
-
-You may **remove all wires now**, they are not needed anymore once the HoodLoader2 is flashed.
-Normally you don't need to do this again, maybe if there is a new HoodLoader2 version.
-
-**Keep on reading** on how to install the board definition files and use the HoodLoader2.
+Now your Arduino should be flashed with the new bootloader.
+To check your HoodLoader2 installation [read on here](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation).
+If its not correctly installed read the instructions carefully and try again.
 
 #### 5. (Optional) Switch back to the old DFU bootloader
 If you want to switch back to the original DFU bootloader with usbserial just do the same procedure.
