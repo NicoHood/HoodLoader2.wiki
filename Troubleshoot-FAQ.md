@@ -1,7 +1,10 @@
 ##### Installation sketch fails to upload
-Try to check your wires again. If you have an unofficial board your ISP header (those 6 pins) might be flipped 180 degree.
-Also ensure to add a 100nF capacitor, nothing less than 100nF!
+Try to check your wires again.
+If you have an unofficial board your ISP header (those 6 pins) might be **flipped 180 degree**.
+Also ensure to add a **100nF capacitor**, nothing less than 100nF!
 ![installation-sketch-fail](pictures/installation-sketch-fail.png)
+
+![Flip180](pictures/Flip180.jpg)
 
 ##### Driver installation failed
 Read the driver installation section in the readme carefully again. There is a link on how to install the drivers for Windows 8.1.
