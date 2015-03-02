@@ -37,7 +37,7 @@ Connect your Arduino to your PC, select the Arduino Uno/Mega board like you are 
 The installation sketch is located in *sketchbook/hardware/HoodLoader2/tools/Atmega_Board_Programmer/Atmega_Board_Programmer.ino*, open it with your Arduino IDE.
 
 In the first lines of the sketch you can optionally choose to what Arduino you are uploading to otherwise it will automatically detect the correct Arduino.
-**Upload the installation sketch to your Arduino Uno/Mega**(ctrl + U). This may take a while.
+**Upload the installation sketch to your Arduino Uno/Mega (Ctrl + U)**. This may take a while.
 
 ![board-programmer](pictures/board-programmer.png)
 
