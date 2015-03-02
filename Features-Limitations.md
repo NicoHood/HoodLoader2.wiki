@@ -1,4 +1,4 @@
-HoodLoader2 is a __bootloader__ not a firmware. It replaces the DFU bootloader with a CDC bootloader + USB-Serial.
+HoodLoader2 is a __bootloader__ not a firmware. It replaces the DFU bootloader with a CDC bootloader + USB-Serial. It might be possible that you don't have a 16u2 on your Arduino board, if its a cheap clone.
 
 The main advantage is to **flash the 16u2 with the Arduino IDE**.
 HoodLoader2 comes with full Arduino compatible USB-Core (see [HID Project](https://github.com/NicoHood/HID))
