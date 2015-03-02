@@ -1,4 +1,4 @@
-Updating to a newer HoodLoader2 version just works like the first install.
+####Updating to a newer HoodLoader2 version just works like the first install.
 
 * Upload the installation sketch and follow the instructions again.
 * Delete and redownload the software files for the board definitions (the avr/ folder).
