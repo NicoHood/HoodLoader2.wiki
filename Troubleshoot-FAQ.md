@@ -1,4 +1,4 @@
-##### Installation sketch fails to upload
+##### Installation sketch fails to burn bootloader
 Try to check your wires again.
 If you have an unofficial board your ISP header (those 6 pins) might be **flipped 180 degree**.
 Also ensure to add a **100nF capacitor**, nothing less than 100nF!
