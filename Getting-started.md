@@ -32,7 +32,7 @@ Both of them are running **independent** from each other.
 If you are uploading USB stuff to the USB MCU you cannot blink the LED on pin 13 of the I/O MCU within the same sketch.
 You'd have to upload and compile two different programs for two different MCUs and [switch to bootloader mode again](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset).
 
-![2Programs](pictures/2Program.png)
+![2Programs](pictures/2Programs.png)
 
 Therefore you cannot simply control the USB functions of the USB MCU from the I/O MCU.
 But I guess you want to! You may implement your own connection protocol.
