@@ -11,7 +11,7 @@ So in bootloader mode your Arduino acts like its used to (except baud 57600).
 
 **HoodLoader2 features:**
 * Bootloader features:
- * CDC Bootloader for the 16u2 (to upload .hex files via avr-dude/Arduino IDE)
+ * CDC Bootloader for the 8u2/16u2/32u2 (to upload .hex files via avr-dude/Arduino IDE)
  * USB-Serial programming of the 328/2560
  * Improved reset features (watchdog reset, double tab reset)
 * No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega drivers)
