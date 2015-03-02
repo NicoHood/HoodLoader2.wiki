@@ -5,7 +5,7 @@ Most of you (me too) down own a professional ISP so we will use a trick here.
 We use a modified version of Nick Gammon's [Atmega Board Programmmer](https://github.com/nickgammon/arduino_sketches).
 In this case the 328/2560 acts as ISP with a the HoodLoader2.hex preloaded in PROGMEM.
 
-#### 1. Prepare your Arduino.
+#### 1. Prepare your Arduino
 First remove __all__ hardware/wires/usb-cable from your Arduino to ensure nothing is messing up the upload.
 Connect all wires like in the picture below. Double check connections!
 
