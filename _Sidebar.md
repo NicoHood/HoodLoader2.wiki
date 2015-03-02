@@ -7,7 +7,7 @@
  * c) [Burning via ISP](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
  * [Verify Installation](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation)
 * [Software Installation](https://github.com/NicoHood/HoodLoader2/wiki/Software-Installation)
-* Getting started
+* [Getting started](https://github.com/NicoHood/HoodLoader2/wiki/Getting-started)
  * [How to use reset](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset)
  * [Uploading programs](https://github.com/NicoHood/HoodLoader2/wiki/Uploading-programs)
  * [Uno/Mega 16u2 Pinout](https://github.com/NicoHood/HoodLoader2/wiki/Arduino-Uno-Mega-16u2-Pinout)
