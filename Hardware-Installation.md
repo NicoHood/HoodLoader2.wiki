@@ -14,4 +14,4 @@ and you need a second working Arduino to burn the bootloader again. Normally thi
 
 | a) | b) and c)|
 |---|---|
-|[[pictures/connections.jpg | width = 300px ]]|[[pictures/ArduinoISP.jpg | width = 300px ]]|
+|[[pictures/connections.jpg | width = 250px ]]|[[pictures/ArduinoISP.jpg | width = 250px ]]|
