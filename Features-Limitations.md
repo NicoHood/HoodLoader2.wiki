@@ -18,6 +18,8 @@ So in bootloader mode your Arduino acts like its used to (except baud 57600).
 * Self flashing sketch to burn the HoodLoader2 to the 16u2 (modified version from Nick Gammon)
 * Software integration for the [HID Project](https://github.com/NicoHood/HID)
 
+HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact me.
+
 **[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):**
 * Arduino IDE integration + programming with the 16u2 (USB-Core)
 * IDE example sketches for HID devices (Mouse, Keyboard, Gamepad, Media/System Keys)
