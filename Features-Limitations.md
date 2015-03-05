@@ -17,6 +17,9 @@ to create your very own custom programs with the normally unused 16u2 USB chip.
 * Self flashing sketch to burn the HoodLoader2 to the 16u2 (modified version from Nick Gammon)
 * Software integration for the [HID Project](https://github.com/NicoHood/HID)
 
+**Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
+and some online shops even sell the bigger 32u2 (I've got two of them :D).
+It might be possible that you don't have a 16u2 on your Arduino board, if its a cheap clone.
 HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact me.
 
 | 8/16/32u2 Flash | Bootloader (4kb)                            | Program (4/12/28kb)    |
@@ -26,20 +29,16 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 
 **[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):**
 * Arduino IDE integration + programming with the 16u2 (USB-Core)
-* IDE example sketches for HID devices (Mouse, Keyboard, Gamepad, Media/System Keys)
-* IDE example sketch for a working Serial + Keyboard demonstration
-* IDE example sketch for PWM demonstration
+* IDE examples for HID devices (Mouse, Keyboard, Gamepad, Media/System Keys)
+* IDE example for a working Serial + Keyboard demonstration
+* IDE example for PWM demonstration
 * IDE example USB-Serial demo (equal to original firmware)
-* IDE example sketch for 16u2 - 328/2560 communication (HoodLoader1 technique)
-* Newer features are listed in the HID Project page itself.
+* IDE example for 16u2 as ISP
+* IDE example for 16u2 - 328/2560 communication (HoodLoader1 technique)
+* IDE example for 16u2 - 328/2560 communication via newer HID Bridge
+* Newer features are listed in the [HID Project wiki](https://github.com/NicoHood/HID/wiki) itself.
 
-**See [HID Project](https://github.com/NicoHood/HID) for the Arduino IDE core files/examples.**
-
-**Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
-and some online shops even sell the bigger 32u2 (I've got two of them :D).
-It might be possible that you don't have a 16u2 on your Arduino board, if its a cheap clone.
-
-**[16u2 features](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:**
+**[16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:**
 * 16kb flash (minus 4kb for the HoodLoader2) (8 for a 8u2, 32 for a 32u2)
 * 500 bytes Ram 8u2 and 16u2 (1000 bytes Ram for a 32u2)
 * 500 bytes EEPROM 8u2 and 16u2 (1000 bytes EEPROM for a 32u2)
