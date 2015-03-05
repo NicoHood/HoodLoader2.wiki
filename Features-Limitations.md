@@ -20,6 +20,11 @@ So in bootloader mode your Arduino acts like its used to (except baud 57600).
 
 HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact me.
 
+| 8/16/32u2 Flash | Bootloader (4kb)                            | Program (4/12/28kb)    |
+|:----------------|:--------------------------------------------|:-----------------------|
+| Before          | DFU Bootloader (via Flip)                   | USB-Serial Firmware    |
+| After           | HoodLoader2 (CDC Bootloader + USB-Serial)   | Custom Sketch/Firmware |
+
 **[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):**
 * Arduino IDE integration + programming with the 16u2 (USB-Core)
 * IDE example sketches for HID devices (Mouse, Keyboard, Gamepad, Media/System Keys)
@@ -48,7 +53,3 @@ and some online shops even sell the bigger 32u2 (I've got two of them :D).
 * No analogue pins
 * No USB-Serial bridge at baud 57600 possible, used for CDC self reprogramming
 
-| 8/16/32u2 Flash | Bootloader (4kb)                            | Program (4/12/28kb)    |
-|:----------------|:--------------------------------------------|:-----------------------|
-| Before          | DFU Bootloader (via Flip)                   | USB-Serial Firmware    |
-| After           | HoodLoader2 (CDC Bootloader + USB-Serial)   | Custom Sketch/Firmware |
