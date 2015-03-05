@@ -6,6 +6,7 @@ The main advantage is to **flash the 16u2 with custom programs, also via the Ard
 HoodLoader2 comes with full Arduino compatible USB-Core (see [HID Project](https://github.com/NicoHood/HID))
 to create your very own custom programs with the normally unused 16u2 USB chip.
 
+![HoodLoader2](pictures/header.jpg)
 
 **HoodLoader2 features:**
 * Bootloader features:
