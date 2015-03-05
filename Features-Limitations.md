@@ -8,7 +8,7 @@ to create your very own custom programs with the normally unused 16u2 USB chip.
 
 ![HoodLoader2](pictures/header.jpg)
 
-**HoodLoader2 features:**
+####HoodLoader2 features:
 * Bootloader features:
  * CDC Bootloader for the 8u2/16u2/32u2 (to upload .hex files via avr-dude/Arduino IDE)
  * USB-Serial Bridge/programming of the 328/2560
@@ -27,7 +27,7 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 | Before          | DFU Bootloader (via Flip)                   | USB-Serial Firmware    |
 | After           | HoodLoader2 (CDC Bootloader + USB-Serial)   | Custom Sketch/Firmware |
 
-**[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):**
+####[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):
 * Arduino IDE integration + programming with the 16u2 (USB-Core)
 * IDE examples for HID devices (Mouse, Keyboard, Gamepad, Media/System Keys)
 * IDE example for a working Serial + Keyboard demonstration
@@ -38,7 +38,7 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 * IDE example for 16u2 - 328/2560 communication via newer HID Bridge
 * Newer features are listed in the [HID Project wiki](https://github.com/NicoHood/HID/wiki) itself.
 
-**[16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:**
+####[16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:
 * 16kb flash (minus 4kb for the HoodLoader2) (8 for a 8u2, 32 for a 32u2)
 * 500 bytes Ram 8u2 and 16u2 (1000 bytes Ram for a 32u2)
 * 500 bytes EEPROM 8u2 and 16u2 (1000 bytes EEPROM for a 32u2)
