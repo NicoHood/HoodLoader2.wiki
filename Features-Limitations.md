@@ -36,7 +36,7 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 * IDE example for 16u2 as ISP
 * IDE example for 16u2 - 328/2560 communication (HoodLoader1 technique)
 * IDE example for 16u2 - 328/2560 communication via newer HID Bridge
-* Newer features are listed in the [HID Project wiki](https://github.com/NicoHood/HID/wiki) itself.
+* Newer features are listed in the [HID Project wiki](https://github.com/NicoHood/HID/wiki/Features) itself.
 
 ####[16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:
 * 16kb flash (minus 4kb for the HoodLoader2) (8 for a 8u2, 32 for a 32u2)
