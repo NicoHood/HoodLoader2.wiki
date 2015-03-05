@@ -1,7 +1,7 @@
 How to compile the bootloader
 =============================
 
-You can compile the bootloader with a Raspberry Pi or with Ubuntu yourself. Everything you need is covered [here (avr-gcc 4.7.2 and 4.8.1 as well!)](https://nicohood.wordpress.com/2015/01/24/how-to-cross-compile-avr-programs-with-raspberry-pi/) See [this tutorial](https://nicohood.wordpress.com/2015/01/24/installing-avr-gcc-4-8-1-and-arduino-ide-1-6-on-raspberry-pi/) on how to get the newer 4.8.1 for raspberry pi
+You can compile the bootloader with a Raspberry Pi, Ubuntu or Windows yourself. Everything you need is covered [here (avr-gcc 4.7.2, 4.8.1 and 4.9.2 as well!)](https://nicohood.wordpress.com/2015/01/24/how-to-cross-compile-avr-programs-with-raspberry-pi/). See [this tutorial](https://nicohood.wordpress.com/2015/01/24/installing-avr-gcc-4-8-1-and-arduino-ide-1-6-on-raspberry-pi/) on how to get the newer 4.8.1 for raspberry pi and [this tutorial](https://nicohood.wordpress.com/2015/02/20/compiling-with-avr-gcc-4-9-2-under-windows/) to get the newest 4.9.2 for Windows.
 
 HoodLoader2.0.3 compiles with 3958(+2 for Mega) bytes with avr-gcc 4.7.2
 and with 3908(+2 for Mega) bytes with avr-gcc 4.8.1.
@@ -10,7 +10,7 @@ USB PID/VID
 ===========
 
 The HoodLoader2 itself uses the official Arduinos VID and PID.
-The HID Project and the board definition files uses a special PID but this has nothing to do with the bootloader itself.
+The HID Project and the board definition files uses a special PID but this has nothing to do with the bootloader itself. **See current inf file/boards.txt for more used PIDs**
 
 ```
 #define LUFA_VID					0x03EB
