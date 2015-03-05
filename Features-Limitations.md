@@ -1,18 +1,16 @@
-HoodLoader2 is a __bootloader__ not a firmware. It replaces the DFU bootloader with a CDC bootloader + USB-Serial. It might be possible that you don't have a 16u2 on your Arduino board, if its a cheap clone.
+HoodLoader2 is a __bootloader__ not a firmware. It replaces the DFU bootloader with a CDC bootloader + USB-Serial.
+The CDC bootloader allows to reprogram the 16u2 while the USB-Serial bridges allows to reprogram the 328/2560.
+So in bootloader mode your Arduino acts like its used to, except baud 57600 which is used for the CDC bootloader.
 
-The main advantage is to **flash the 16u2 with the Arduino IDE**.
+The main advantage is to **flash the 16u2 with custom programs, also via the Arduino IDE**.
 HoodLoader2 comes with full Arduino compatible USB-Core (see [HID Project](https://github.com/NicoHood/HID))
 to create your very own custom programs with the normally unused 16u2 USB chip.
 
-**The USB-Serial bridges allows to reprogram the 328/2560.**
-So in bootloader mode your Arduino acts like its used to (except baud 57600).
-
-**See [HID Project](https://github.com/NicoHood/HID) for the Arduino IDE core files/examples.**
 
 **HoodLoader2 features:**
 * Bootloader features:
  * CDC Bootloader for the 8u2/16u2/32u2 (to upload .hex files via avr-dude/Arduino IDE)
- * USB-Serial programming of the 328/2560
+ * USB-Serial Bridge/programming of the 328/2560
  * Improved reset features (watchdog reset, double tab reset)
 * No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega drivers)
 * Self flashing sketch to burn the HoodLoader2 to the 16u2 (modified version from Nick Gammon)
@@ -34,8 +32,11 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 * IDE example sketch for 16u2 - 328/2560 communication (HoodLoader1 technique)
 * Newer features are listed in the HID Project page itself.
 
+**See [HID Project](https://github.com/NicoHood/HID) for the Arduino IDE core files/examples.**
+
 **Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
 and some online shops even sell the bigger 32u2 (I've got two of them :D).
+It might be possible that you don't have a 16u2 on your Arduino board, if its a cheap clone.
 
 **[16u2 features](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:**
 * 16kb flash (minus 4kb for the HoodLoader2) (8 for a 8u2, 32 for a 32u2)
