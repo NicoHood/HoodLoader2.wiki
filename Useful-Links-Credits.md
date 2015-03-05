@@ -14,5 +14,5 @@
 * [How to use AVR-Dude](http://www.ladyada.net/learn/avr/avrdude.html)
 * [Installing a bootloader in general](https://learn.sparkfun.com/tutorials/installing-an-arduino-bootloader)
 * [IRLremote is also HoodLoader2 compatible](https://github.com/NicoHood/IRLremote)
-* [Hackaday post about HoodLoader2](hackaday.com/2014/11/30/using-the-second-microcontroller-on-an-arduino)
+* [Hackaday post about HoodLoader2](http://hackaday.com/2014/11/30/using-the-second-microcontroller-on-an-arduino)
 * See http://nicohood.wordpress.com/ for more tutorials, projects and contact.
