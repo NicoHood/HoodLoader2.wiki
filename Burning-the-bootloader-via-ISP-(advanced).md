@@ -7,17 +7,16 @@ You can either use any official ISP or [let your Arduino Uno/Mega/Leonardo/Micro
 
 ```
 HoodLoader2 Fuses:
-low_fuses=0xFF
-high_fuses=0xD8
-extended_fuses=0xFC
+low_fuses=0xEF
+high_fuses=0xD8 (boot to Bootloader)
+extended_fuses=0xFC (no HWBE)
 unlock_bits=0x3F
-lock_bits=0x2F
-
+lock_bits=0x0F
 
 Official DFU + USB-Serial Fuses:
 low_fuses=0xEF
-high_fuses=0xD9
-extended_fuses=0xF4
+high_fuses=0xD9 (boot to program)
+extended_fuses=0xF4 (with HWBE)
 unlock_bits=0x3F
-lock_bits=0xCF
+lock_bits=0x0F
 ```
