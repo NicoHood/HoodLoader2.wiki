@@ -1,7 +1,7 @@
 In order to use all 7 available I/O pins you have to solder the missing 4 pin header.
 It might be possible that your Arduino board does not have this header because it is
 a) too old or b) not an original Arduino.
-It might be possible that you don't have a 16u2 on your Arduino board, if its a cheap clone.
+It might be possible that you don't have a 16u2 on your Arduino board at all, if its a cheap clone.
 The 4 pin header and also the ISP header [might be flipped](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header) on non official boards.
 
 [No 4Pin Header](pictures/No4Pin.jpg)
