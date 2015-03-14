@@ -55,6 +55,8 @@ To control the burning you have two options:
 5. Wait until the Led blinks.
 6. You may close the Serial monitor now.
 
+For more help have a look [here](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ).
+
 ![installation-sketch](pictures/installation-sketch.png)
 
 ##### (Optional) Control via pin 7:
@@ -105,4 +107,3 @@ Set FORCE_MEGA_BOOTLOADER to true if you want to flash the DFU bootloader for an
 #define USE_ATMEGA16U2_DFU_FULL true
 #endif
 ```
-
