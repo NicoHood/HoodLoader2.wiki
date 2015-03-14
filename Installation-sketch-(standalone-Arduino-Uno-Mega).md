@@ -34,11 +34,11 @@ PIN 7    - Force HoodLoader2 upload
 ```
 
 #### 2. Upload the installation sketch
-Connect your Arduino to your PC, select the Arduino Uno/Mega board like you are used to (do not select 16u2).
-The installation sketch is located in *sketchbook/hardware/HoodLoader2/tools/HoodLoader2_Installation_Sketch/HoodLoader2_Installation_Sketch*, open it with your Arduino IDE.
-
-In the first lines of the sketch you can optionally change some options to use HL2 with a 8u2 or 32u2 for example.
-**Upload the installation sketch to your Arduino Uno/Mega (Ctrl + U)**. This may take a while.
+1. Connect your Arduino to your PC
+2. Select the Arduino Uno/Mega board like you are used to (do not select 16u2).
+3. Open the installation sketch [`HoodLoader2_Installation_Sketch.ino`](https://github.com/NicoHood/HoodLoader2/blob/master/tools/HoodLoader2_Installation_Sketch/HoodLoader2_Installation_Sketch.ino)
+4. Edit the Settings if needed (for 8u2 or 32u2 board for example).
+5. Upload the installation sketch to your Arduino Uno/Mega (Ctrl + U)**. This may take a while.
 
 ![board-programmer](pictures/board-programmer.png)
 
