@@ -11,4 +11,4 @@ See the [16u2 pinout](https://github.com/NicoHood/HoodLoader2/wiki/Arduino-Uno-M
 
 First you need a 2x2 pin header from a shop of your choice. Then solder it like this:
 
-TODO picture soldered header
+[4Pin Header](pictures/4Pin.jpg)
