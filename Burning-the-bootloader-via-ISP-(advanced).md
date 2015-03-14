@@ -4,6 +4,8 @@ You can do this with your program if choice (e.g. avr-dude) or use the Arduino I
 select the correct MCU, board, bootloader, programmer and hit "burn bootloader".
 
 You can either use any official ISP or [let your Arduino Uno/Mega/Leonardo/Micro/16u2 act as ISP](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP).
+Select 16u2 as Board and the Bootloader (HoodLoader2 Uno/Mega) in the Bootloader menu and hit "Burn Bootloader".
+You can also burn the original DFU bootloader (with USB-Serial) this way.
 
 ```
 HoodLoader2 Fuses:
