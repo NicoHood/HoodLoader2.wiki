@@ -1,9 +1,8 @@
 You can also use a 2nd Arduino to flash the bootloader.
 For example if you can't access the first Arduino for some reason. 
 We are just uploading the [installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Installation-sketch-%28standalone-Arduino-Uno-Mega%29) to another Arduino and connect the wires a bit different.
-You can use **any kind of Arduino** Leonardo/Micro/Mega/Uno/Nano etc for this operation.
 
-You can (optionally) also use another [Arduino as ISP](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP) to burn the bootloader. This is for more advanced users and for quick developing.
+You can use **any kind of Arduino** Leonardo/Micro/Mega/Uno/Nano etc for this operation.
 
 ### 1. Prepare your Arduino
 Unplug both Arduinos from USB. Never change wires when the devices are powered!
