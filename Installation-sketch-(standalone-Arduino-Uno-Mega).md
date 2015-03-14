@@ -59,6 +59,7 @@ To control the burning you have two options:
 
 ##### (Optional) Control via pin 7:
 You can use this option to flash the HoodLoader2 if your serial port does not work for some reason.
+
 1. Put in the 100nF capacitor.
 2. Press the reset button.
 3. Connect pin 7 with ground.
