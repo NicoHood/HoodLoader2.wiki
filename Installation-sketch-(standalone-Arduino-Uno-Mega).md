@@ -38,7 +38,8 @@ PIN 7    - Force HoodLoader2 upload
 2. Select the Arduino Uno/Mega board like you are used to (do not select 16u2).
 3. Open the installation sketch [`HoodLoader2_Installation_Sketch.ino`](https://github.com/NicoHood/HoodLoader2/blob/master/tools/HoodLoader2_Installation_Sketch/HoodLoader2_Installation_Sketch.ino)
 4. Edit the Settings if needed (for 8u2 or 32u2 board for example).
-5. Upload the installation sketch to your Arduino Uno/Mega (Ctrl + U)**. This may take a while.
+5. Upload the installation sketch to your Arduino Uno/Mega (Ctrl + U).
+6. Wait until it says "Done uploading". This may take a while.
 
 ![board-programmer](pictures/board-programmer.png)
 
