@@ -10,7 +10,7 @@ First remove __all__ hardware/wires/usb-cable from your Arduino to ensure nothin
 Never change wires when the devices are powered! 
 Connect all wires like in the picture below. Double check connections!
 
-Note: It might be possible that your ICSP header of the 16u2 is [flipped 180 degrees](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header( on some unofficial boards.
+Note: It might be possible that your ICSP header of the 16u2 is [flipped 180 degrees](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header) on some unofficial boards.
 
 The 100nF Capacitor is needed to prevent the 328/2560 from not being reset.
 Only plug it in __after__ the sketch is uploaded to the 16u2, you will see a note later in the instruction.
@@ -35,9 +35,9 @@ PIN 7    - Force HoodLoader2 upload
 
 #### 2. Upload the installation sketch
 Connect your Arduino to your PC, select the Arduino Uno/Mega board like you are used to (do not select 16u2).
-The installation sketch is located in *sketchbook/hardware/HoodLoader2/tools/Atmega_Board_Programmer/Atmega_Board_Programmer.ino*, open it with your Arduino IDE.
+The installation sketch is located in *sketchbook/hardware/HoodLoader2/tools/HoodLoader2_Installation_Sketch/HoodLoader2_Installation_Sketch*, open it with your Arduino IDE.
 
-In the first lines of the sketch you can optionally choose to what Arduino you are uploading to otherwise it will automatically detect the correct Arduino.
+In the first lines of the sketch you can optionally change some options to use HL2 with a 8u2 or 32u2 for example.
 **Upload the installation sketch to your Arduino Uno/Mega (Ctrl + U)**. This may take a while.
 
 ![board-programmer](pictures/board-programmer.png)
@@ -47,24 +47,60 @@ Once the installation sketch is uploaded to your main MCU you are able to burn t
 To control the burning you have two options:
 
 ##### Control via Serial:
-Open the Serial port monitor at baud 115200. **Now put in the 100nF capacitor.**
-Follow the instructions (press 'H' + Enter) and wait. You may close the Serial monitor now.
+1. Open the Serial port monitor at baud 115200. 
+2. Put in the 100nF capacitor.
+3. Follow the instructions (press 'U' or 'M' + Enter) and wait.
+4. Your USB device will disconnect and the 328/2560 will flash the new bootloader.
+5. Wait until the Led blinks.
+6. You may close the Serial monitor now.
 
 ![installation-sketch](pictures/installation-sketch.png)
 
 ##### (Optional) Control via pin 7:
-**First put in the 100nF capacitor.** Press the reset button.
-Connect pin 7 with ground to flash the HoodLoader2 if your serial port does not work for some reason.
+You can use this option to flash the HoodLoader2 if your serial port does not work for some reason.
+1. Put in the 100nF capacitor.
+2. Press the reset button.
+3. Connect pin 7 with ground.
+4. Your USB device will disconnect and the 328/2560 will flash the new bootloader.
+5. Wait until the Led blinks.
 
-Your USB device will disconnect and the 328/2560 will flash the new bootloader.
-
+If the Led blinks slow (every second) the installation failed.
 For more help have a look [here](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ).
 
 #### 4. Check bootloader installation
-Now your Arduino should be flashed with the new bootloader.
-To check your HoodLoader2 installation [read on here](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation).
+Now your Arduino should be flashed with the new bootloader if the Led blinks fast (every 100ms).
+To check your HoodLoader2 installation version [read on here](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation).
 If its not correctly installed read the instructions carefully and try again.
 
 #### 5. (Optional) Switch back to the old DFU bootloader
-If you want to switch back to the original DFU bootloader with usbserial just do the same procedure.
-Enter 'D' for DFU on the Serial monitor or short pin 8 to ground. You can use avrdude to flash .hex files so DFU is not really needed anymore.
+You can use avrdude to flash .hex files so DFU is not really needed anymore.
+If you want to switch back to the original DFU bootloader with Usb-Serial anyways just do the same procedure.
+Enter 'D' for DFU on the Serial monitor or short pin 8 to ground.
+
+By default this will only install the DFU bootloader, not the USB-Serial Firmware.
+If you also want to install the USB-Serial Firmware with DFU at once you should change some default settings.
+Set FORCE_MEGA_BOOTLOADER to true if you want to flash the DFU bootloader for an Arduino Mega.
+
+```cpp
+// make some of these false to reduce compile size (the ones you don't want)
+#define USE_ATMEGA8U2 false
+#define USE_ATMEGA16U2 true
+#define USE_ATMEGA32U2 false
+#define USE_AT90USB162 false // todo, not supported
+
+// also use Mega 16u2 bootloader files?
+#define USE_MEGA_BOOTLOADER false
+
+// force Mega bootloader for blind pin selection/DFU hex file
+#define FORCE_MEGA_BOOTLOADER false
+
+// DFU options (16u2 only)
+#ifdef USE_ATMEGA16U2
+#define USE_ATMEGA16U2_DFU true
+// use the full 16kb DFU Bootloader with USB-Serial
+// you have to deactuivate the mega bootloader then
+// but you can stull burn a mega DFU file in the followed setting
+#define USE_ATMEGA16U2_DFU_FULL true
+#endif
+```
+
