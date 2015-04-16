@@ -27,7 +27,7 @@ Once you are in bootloader mode the 16u2 functions the same as the normal USB-Se
 However it is not a real factory reset, it just removed the uploaded program.
 To fully move back to factory defaults [see this](https://github.com/NicoHood/HoodLoader2/wiki/Moving-back-to-factory-defaults).
 
-######Does it work with cheaper clones?
+#####Does it work with cheaper clones?
 Yes it should work the same. It might happen that you do not have a 16u2 chip on your board at all, for the very cheap onces.
 But if you have a 16u2 (sometimes 8u2 or even 32u2) it just works the same.
 It might happen that the [4 pin header](https://github.com/NicoHood/HoodLoader2/wiki/4-Pin-Header) is not broken out or that the [ISP header pins are flipped](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header).
