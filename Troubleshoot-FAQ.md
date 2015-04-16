@@ -1,3 +1,36 @@
+#####Disadvantages of HoodLoader2
+People ask if there are any disadvantages with HoodLoader2 (HL2).
+First you have to understand what HL2 actually does and how it works.
+Have a look at the [features](https://github.com/NicoHood/HoodLoader2/wiki/Features-Limitations#hoodloader2-features), especially the table.
+As you can see HL2 includes the BootLoader and the USB-Serial Bridge in the whole bootloader.
+Meaning once HL2 is installed you can use your Arduino as before, you wont notice any difference.
+
+The main difference is that you can easier upload custom programs to the 16u2 and 328 at the same time.
+Enter [bootloader mode](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset) and you can flash the 16u2 or the 328. Before HL2 you had to flash the 16u2 program, test it, flash back USB-Serial firmware, reprogram the 328, flash your 16u2 program again and test once more. Over and over.
+As you can see HL2 just moves the USB-Serial into the bootloader section and adds self programming options.
+
+#####HID Project
+HL2 enables to upload programs to the 16u2. What and how you upload is up to you.
+You still can upload .hex firmwares via avrdude (what you did with a dfu programmer before).
+However Arduino users want a nice IDE integration with a simple upload button.
+Therefore I needed to modify the IDE to be compatible with the new 16u2 chip.
+I've added this to my HID-Project which gives enhanced HID (Keyboard etc) functions.
+This way you can program your 16u2 with custom Arduino IDE sketches and even use the enhanced HID stuff.
+
+#####Revert to factory state
+Once a program is loaded to the 16u2 it runs by default. If you want to "revert" this, you can delete the sketch via avrdude.
+This way the bootloader (HL2) runs and you can use the USB-Serial Bridge.
+If this is too complicated for you just upload the [RunBootloader](https://github.com/NicoHood/HID/blob/master/examples/Projects/HoodLoader2_RunBootloader/HoodLoader2_RunBootloader.ino) example to your Arduino and it will return to the bootloader again every startup.
+Once you are in bootloader mode the 16u2 functions the same as the normal USB-Serial bridge.
+However it is not a real factory reset, it just removed the uploaded program.
+To fully move back to factory defaults [see this](https://github.com/NicoHood/HoodLoader2/wiki/Moving-back-to-factory-defaults).
+
+######Does it work with cheaper clones?
+Yes it should work the same. It might happen that you do not have a 16u2 chip on your board at all, for the very cheap onces.
+But if you have a 16u2 (sometimes 8u2 or even 32u2) it just works the same.
+It might happen that the [4 pin header](https://github.com/NicoHood/HoodLoader2/wiki/4-Pin-Header) is not broken out or that the [ISP header pins are flipped](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header).
+But overall there shouldn't be any difference for clones.
+
 ##### Installation sketch fails to burn bootloader
 Read the installing instructions carefully, double check connections and __don't panic__!
 If you have an unofficial board your ISP header (those 6 pins) might be [flipped 180 degree](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header).
