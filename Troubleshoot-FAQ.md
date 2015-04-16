@@ -9,6 +9,8 @@ The main difference is that you can easier upload custom programs to the 16u2 an
 Enter [bootloader mode](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset) and you can flash the 16u2 or the 328. Before HL2 you had to flash the 16u2 program, test it, flash back USB-Serial firmware, reprogram the 328, flash your 16u2 program again and test once more. Over and over.
 As you can see HL2 just moves the USB-Serial into the bootloader section and adds self programming options.
 
+There is no real disadvantage. The only restriction is that you cannot use baud 57600 for USB-Serial since its used for reprogramming the 16u2.
+
 #####HID Project
 HL2 enables to upload programs to the 16u2. What and how you upload is up to you.
 You still can upload .hex firmwares via avrdude (what you did with a dfu programmer before).
