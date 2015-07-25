@@ -10,12 +10,15 @@ to create your very own custom programs with the normally unused 16u2 USB chip.
 
 ####HoodLoader2 features:
 * Bootloader features:
- * CDC Bootloader for the 8u2/16u2/32u2 (to upload .hex files via avr-dude/Arduino IDE)
+ * CDC Bootloader for the 8u2/16u2/32u2/32u4 (to upload .hex files via avr-dude/Arduino IDE)
  * USB-Serial Bridge/programming of the 328/2560
  * Improved reset features (watchdog reset, double tab reset)
 * No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega drivers)
 * Self flashing sketch to burn the HoodLoader2 to the 16u2 (modified version from Nick Gammon)
 * Software integration for the [HID Project](https://github.com/NicoHood/HID)
+* Up to 2M baud rate, full duplex (since 2.0.5)
+* Also supports AtMega32u4 (no lock byte support, since 2.0.5)
+* EEPROM programming support for 32u2 (since 2.0.5)
 
 **Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
 and some online shops even sell the bigger 32u2 (I've got two of them :D).
