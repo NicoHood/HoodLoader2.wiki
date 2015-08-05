@@ -46,7 +46,7 @@ lock_bits=0x0F
 ```
 
 ###32u4
-![Connections](https://cloud.githubusercontent.com/assets/10388645/8991887/b0a59712-36fb-11e5-9c30-8680e57643c5.png)
+![Connections](pictures/32u4ISP.png)
 
 1. Follow [this tutorial](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP) to setup the ISP and other settings.
 2. Select under `Tools > Board` HoodLoader2 32u4
