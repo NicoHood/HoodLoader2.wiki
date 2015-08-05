@@ -1,7 +1,8 @@
 This is for advanced users who want to burn the bootloader with an external ISP directly.
 You can do this with your program if choice (e.g. avr-dude) or use the Arduino IDE.
-You can either use an official ISP or let your Arduino Uno/Mega/Leonardo/Micro/16u2 act as ISP.
+You can either use an official ISP or let your [Arduino Uno/Mega/Leonardo/Micro/16u2 act as ISP](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP).
 You can also burn the original DFU bootloader (with USB-Serial) this way.
+Scroll down for 32u4 instructions
 
 ###Arduino as ISP
 Assuming you want to use a 2nd Arduino as ISP with the IDE follow these steps:
@@ -23,9 +24,10 @@ PIN 10   - 16u2 RESET
 ```
 
 1. Follow [this tutorial](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP) to setup the ISP and other settings.
-2. Select under `Tools > Board` HoodLoader2 16u2 (or DFU)
-3. In the `Tools > Bootloader` menu  select HoodLoader2 Uno or Mega
-4. Hit under `Tools` "Burn Bootloader".
+2. Select under `Tools > Board` HoodLoader2 16u2
+3. In the `Tools > Bootloader` menu  select HoodLoader2 Uno, Mega (or DFU)
+4. In the `Tools > Programmer` menu select Arduino as ISP (Leonardo).
+5. Hit under `Tools` "Burn Bootloader".
 
 ```
 HoodLoader2 Fuses:
@@ -41,4 +43,36 @@ high_fuses=0xD9 (boot to program)
 extended_fuses=0xF4 (with HWBE)
 unlock_bits=0x3F
 lock_bits=0x0F
+```
+
+###32u4
+![Connections](https://cloud.githubusercontent.com/assets/10388645/8991887/b0a59712-36fb-11e5-9c30-8680e57643c5.png)
+
+1. Follow [this tutorial](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP) to setup the ISP and other settings.
+2. Select under `Tools > Board` HoodLoader2 32u4
+3. In the `Tools > Bootloader` menu  select HoodLoader2 Leonardo, Micro (or DFU)
+4. In the `Tools > Programmer` menu select Arduino as ISP (Leonardo).
+5. Hit under `Tools` "Burn Bootloader".
+
+```
+HoodLoader2 Fuses:
+low_fuses=0xFF
+high_fuses=0xD8 (boot to Bootloader)
+extended_fuses=0xFC (no HWBE)
+unlock_bits=0x3F
+lock_bits=0x2F
+
+DFU Fuses:
+low_fuses=0xFF
+high_fuses=0xD9 (boot to program)
+extended_fuses=0xC4 (with HWBE)
+unlock_bits=0x3F
+lock_bits=0x2F
+
+Original Fuses:
+low_fuses=0xEF
+high_fuses=0xD8 (boot to bootloader)
+extended_fuses=0xCB (no HWBE)
+unlock_bits=0x3F
+lock_bits=0x2F
 ```
