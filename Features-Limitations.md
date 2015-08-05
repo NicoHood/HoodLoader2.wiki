@@ -1,10 +1,12 @@
-HoodLoader2 is a __bootloader__ not a firmware. It replaces the DFU bootloader with a CDC bootloader + USB-Serial.
-The CDC bootloader allows to reprogram the 16u2 while the USB-Serial bridges allows to reprogram the 328/2560.
-So in bootloader mode your Arduino acts like its used to, except baud 57600 which is used for the CDC bootloader.
+HoodLoader2 is a __bootloader__ not a firmware. It replaces the standard (DFU for Uno/Mega, CDC for Leonardo/Micro) bootloader with a CDC bootloader + Fast USB-Serial all together.
+The CDC bootloader allows to reprogram the 8/16/32u2/32u4 (USB MCU) while the USB-Serial bridges allows to reprogram external microcontrollers (I/O MCU) such as the 328/2560.
+So for the 8/16/32u2 (Uno/Mega) you are now able to program the USB MCU and for a 32u4 (Leonardo/Micro) you are now able to also upload programs to other MCUs with a Serial bootloader. All MCUs will work with full duplex 2M baudrate, except baud ~~57600~~ 1200(since 2.0.5) which is used for the CDC bootloader!
 
-The main advantage is to **flash the 16u2 with custom programs, also via the Arduino IDE**.
+The original idea was to **flash the 16u2 with custom programs, also via the Arduino IDE**.
 HoodLoader2 comes with full Arduino compatible USB-Core (see [HID Project](https://github.com/NicoHood/HID))
 to create your very own custom programs with the normally unused 16u2 USB chip.
+
+With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can use an Arduino (Pro) Micro together with a Pro Mini for example and get the best out of both MCUs. See wiki information on [how to connect them together](TODO) properly.
 
 ![HoodLoader2](pictures/header.jpg)
 
@@ -13,12 +15,12 @@ to create your very own custom programs with the normally unused 16u2 USB chip.
  * CDC Bootloader for the 8u2/16u2/32u2/32u4 (to upload .hex files via avr-dude/Arduino IDE)
  * USB-Serial Bridge/programming of the 328/2560
  * Improved reset features (watchdog reset, double tab reset)
-* No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega drivers)
-* Self flashing sketch to burn the HoodLoader2 to the 16u2 (modified version from Nick Gammon)
+ * Up to 2M baud rate, full duplex (since 2.0.5)
+ * Also supports AtMega32u4 (no lock byte support, since 2.0.5)
+ * EEPROM programming support for 32u2 only (since 2.0.5)
+* No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega/Leonardo/Micro drivers)
+* Self flashing sketch to burn the HoodLoader2 with a standalone or 3nd Arduino (modified version from Nick Gammon)
 * Software integration for the [HID Project](https://github.com/NicoHood/HID)
-* Up to 2M baud rate, full duplex (since 2.0.5)
-* Also supports AtMega32u4 (no lock byte support, since 2.0.5)
-* EEPROM programming support for 32u2 (since 2.0.5)
 
 **Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
 and some online shops even sell the bigger 32u2 (I've got two of them :D).
@@ -28,6 +30,12 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 | 8/16/32u2 Flash | Bootloader (4kb)                            | Program (4/12/28kb)    |
 |:----------------|:--------------------------------------------|:-----------------------|
 | Before          | DFU Bootloader (via Flip)                   | USB-Serial Firmware    |
+| After           | HoodLoader2 (CDC Bootloader + USB-Serial)   | Custom Sketch/Firmware |
+
+
+| 32u4 Flash      | Bootloader (4kb)                            | Program (28kb)         |
+|:----------------|:--------------------------------------------|:-----------------------|
+| Before          | CDC Bootloader (via Arduino  IDE)           | Custom Sketch/Firmware |
 | After           | HoodLoader2 (CDC Bootloader + USB-Serial)   | Custom Sketch/Firmware |
 
 ####[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):
