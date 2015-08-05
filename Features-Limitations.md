@@ -1,5 +1,7 @@
 HoodLoader2 is a __bootloader__ not a firmware. It replaces the standard (DFU for Uno/Mega, CDC for Leonardo/Micro) bootloader with a CDC bootloader + Fast USB-Serial all together.
+
 The CDC bootloader allows to reprogram the 8/16/32u2/32u4 (USB MCU) while the USB-Serial bridges allows to reprogram external microcontrollers (I/O MCU) such as the 328/2560.
+
 So for the 8/16/32u2 (Uno/Mega) you are now able to program the USB MCU and for a 32u4 (Leonardo/Micro) you are now able to also upload programs to other MCUs with a Serial bootloader. All MCUs will work with full duplex 2M baudrate, except baud ~~57600~~ 1200(since 2.0.5) which is used for the CDC bootloader!
 
 The original idea was to **flash the 16u2 with custom programs, also via the Arduino IDE**.
