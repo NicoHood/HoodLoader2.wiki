@@ -2,7 +2,7 @@ In order to upload programs to a 328 or any other MCU you need to connect a few 
 
 **Do not forget the capacitor or it will not work!.**
 
-**TODO Picture**
+![connections](pictures/Micro_Nano_bb.png)
 
 ```
 Pin connections:
