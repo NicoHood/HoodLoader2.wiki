@@ -6,7 +6,7 @@ The original idea was to **flash the 8/16/32u2 with custom programs, also via th
 HoodLoader2 comes with full Arduino compatible USB-Core (see [HID Project](https://github.com/NicoHood/HID))
 to create your very own custom programs with the normally unused 16u2 USB chip.
 
-With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can **use an Arduino (Pro) Micro together with a Pro Mini** for example and get the best out of both MCUs. See wiki information on [how to connect them together](https://github.com/NicoHood/HoodLoader2/wiki/HoodLoader2-with-a-32u4) properly.
+With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can **use an Arduino (Pro) Micro together with a Pro Mini** for example and get the best out of both MCUs. See wiki information on [how to connect them together](https://github.com/NicoHood/HoodLoader2/wiki/HoodLoader2-32u4-Usage) properly.
 
 ![HoodLoader2](pictures/header.jpg)
 
