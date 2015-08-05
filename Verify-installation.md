@@ -6,4 +6,5 @@ See [this](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#does-no
 
 ![version](pictures/version.png)
 
+If everything is okay you may remove the wires now (plug it out first to not destroy anything).
 **Keep on reading** on how to [install the board definition files](https://github.com/NicoHood/HoodLoader2/wiki/Software-Installation) and use the HoodLoader2.

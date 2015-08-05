@@ -75,6 +75,7 @@ For more help have a look [here](https://github.com/NicoHood/HoodLoader2/wiki/Tr
 Now your Arduino should be flashed with the new bootloader if the Led blinks fast (every 100ms).
 To check your HoodLoader2 installation version [read on here](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation).
 If its not correctly installed read the instructions carefully and try again.
+But if everything is okay you may remove the wires now (plug it out first to not destroy anything).
 
 #### 5. (Optional) Switch back to the old DFU bootloader
 You can use avrdude to flash .hex files so DFU is not really needed anymore.

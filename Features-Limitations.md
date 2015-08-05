@@ -1,44 +1,40 @@
-HoodLoader2 is a __bootloader__ not a firmware. It replaces the DFU bootloader with a CDC bootloader + USB-Serial.
-The CDC bootloader allows to reprogram the 16u2 while the USB-Serial bridges allows to reprogram the 328/2560.
-So in bootloader mode your Arduino acts like its used to, except baud 57600 which is used for the CDC bootloader.
+HoodLoader2 is a __bootloader__ not a firmware. It replaces the standard (DFU for Uno/Mega, CDC for Leonardo/Micro) bootloader with a CDC bootloader + Fast USB-Serial all together.
 
-The main advantage is to **flash the 16u2 with custom programs, also via the Arduino IDE**.
+The CDC bootloader allows to **reprogram the 8/16/32u2/32u4** (USB MCU) while the **Fast USB-Serial bridge** allows to reprogram external microcontrollers (I/O MCU) such as the 328/2560. All MCUs will work with full duplex 2M baudrate, except baud ~~57600~~ 1200(since 2.0.5) which is used for the CDC bootloader!
+
+The original idea was to **flash the 8/16/32u2 with custom programs, also via the Arduino IDE**.
 HoodLoader2 comes with full Arduino compatible USB-Core (see [HID Project](https://github.com/NicoHood/HID))
 to create your very own custom programs with the normally unused 16u2 USB chip.
+
+With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can **use an Arduino (Pro) Micro together with a Pro Mini** for example and get the best out of both MCUs. See wiki information on [how to connect them together](https://github.com/NicoHood/HoodLoader2/wiki/HoodLoader2-32u4-Usage) properly.
 
 ![HoodLoader2](pictures/header.jpg)
 
 ####HoodLoader2 features:
 * Bootloader features:
- * CDC Bootloader for the 8u2/16u2/32u2 (to upload .hex files via avr-dude/Arduino IDE)
- * USB-Serial Bridge/programming of the 328/2560
+ * CDC Bootloader for the 8u2/16u2/32u2/32u4 (to upload .hex files via avr-dude/Arduino IDE to the USB MCU)
+ * Fast USB-Serial Bridge (to  upload .hex files via avr-dude/Arduino IDE to the 328/2560 I/O MCU)
  * Improved reset features (watchdog reset, double tab reset)
-* No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega drivers)
-* Self flashing sketch to burn the HoodLoader2 to the 16u2 (modified version from Nick Gammon)
+ * Up to 2M baud rate, full duplex (since 2.0.5)
+ * Also supports AtMega32u4 (no lock byte support, since 2.0.5)
+ * EEPROM programming support for 32u2 only (since 2.0.5)
+* No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega/Leonardo/Micro drivers)
+* Self flashing sketch to burn the HoodLoader2 with a standalone or 2nd Arduino (modified version from Nick Gammon)
 * Software integration for the [HID Project](https://github.com/NicoHood/HID)
+
+####8/16/32u2
 
 **Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
 and some online shops even sell the bigger 32u2 (I've got two of them :D).
 It might be possible that you don't have a 16u2 on your Arduino board, if its a cheap clone.
 HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact me.
 
-| 8/16/32u2 Flash | Bootloader (4kb)                            | Program (4/12/28kb)    |
-|:----------------|:--------------------------------------------|:-----------------------|
-| Before          | DFU Bootloader (via Flip)                   | USB-Serial Firmware    |
-| After           | HoodLoader2 (CDC Bootloader + USB-Serial)   | Custom Sketch/Firmware |
+| 8/16/32u2 Flash | Bootloader (4kb)                               | Program (4/12/28kb)    |
+|:----------------|:-----------------------------------------------|:-----------------------|
+| Before          | DFU Bootloader (via Flip)                      | USB-Serial Firmware    |
+| After           | HoodLoader2 (CDC Bootloader + Fast USB-Serial) | Custom Sketch/Firmware |
 
-####[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):
-* Arduino IDE integration + programming with the 16u2 (USB-Core)
-* IDE examples for HID devices (Mouse, Keyboard, Gamepad, Media/System Keys)
-* IDE example for a working Serial + Keyboard demonstration
-* IDE example for PWM demonstration
-* IDE example USB-Serial demo (equal to original firmware)
-* IDE example for 16u2 as ISP
-* IDE example for 16u2 - 328/2560 communication (HoodLoader1 technique)
-* IDE example for 16u2 - 328/2560 communication via newer HID Bridge
-* Newer features are listed in the [HID Project wiki](https://github.com/NicoHood/HID/wiki/Features) itself.
-
-####[16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:
+#####[16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:
 * 16kb flash (minus 4kb for the HoodLoader2) (8 for a 8u2, 32 for a 32u2)
 * 500 bytes Ram 8u2 and 16u2 (1000 bytes Ram for a 32u2)
 * 500 bytes EEPROM 8u2 and 16u2 (1000 bytes EEPROM for a 32u2)
@@ -54,3 +50,22 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 * No analogue pins
 * No USB-Serial bridge at baud 57600 possible, used for CDC self reprogramming
 
+####32u4
+
+With HoodLoader 2.0.5 the Arduino Leonardo/Micro can be used as well:
+
+| 32u4 Flash      | Bootloader (4kb)                               | Program (28kb)         |
+|:----------------|:-----------------------------------------------|:-----------------------|
+| Before          | CDC Bootloader (via Arduino  IDE)              | Custom Sketch/Firmware |
+| After           | HoodLoader2 (CDC Bootloader + Fast USB-Serial) | Custom Sketch/Firmware |
+
+####[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):
+* Arduino IDE integration + programming with the 16u2 (USB-Core)
+* IDE examples for HID devices (Mouse, Keyboard, Gamepad, Media/System Keys)
+* IDE example for a working Serial + Keyboard demonstration
+* IDE example for PWM demonstration
+* IDE example USB-Serial demo (equal to original firmware)
+* IDE example for 16u2 as ISP
+* IDE example for 16u2 - 328/2560 communication (HoodLoader1 technique)
+* IDE example for 16u2 - 328/2560 communication via newer HID Bridge
+* Newer features are listed in the [HID Project wiki](https://github.com/NicoHood/HID/wiki/Features) itself.

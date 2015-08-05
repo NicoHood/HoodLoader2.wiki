@@ -1,9 +1,13 @@
 a) Upload sketches to the 328/2560
 ----------------------------------
 
-Short the 16u2's reset pin twice to enter bootloader mode. You can upload your Arduino sketch like you are used to.
-You might need to check the correct Serial port in the IDE though. To start the 16u2 sketch again short reset once.
+Short the 16u2's reset pin twice to enter bootloader mode.
+You can upload your Arduino sketch like you are used to.
+You need to check the **new Serial port** in the IDE.
+To start the 16u2 sketch again short reset once.
 To get Serial Debug output from the 328/2560 you also have to enter bootloader mode again.
+
+**Tip:** When in 16u2 program mode you can select HL2 Uno HID-Bridge and hit upload. The 16u2 will reset, go into bootloader mode and the program will upload to the 328 instead.
 
 
 b) Upload sketches to the 16u2 via IDE
