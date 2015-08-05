@@ -29,10 +29,10 @@ and some online shops even sell the bigger 32u2 (I've got two of them :D).
 It might be possible that you don't have a 16u2 on your Arduino board, if its a cheap clone.
 HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact me.
 
-| 8/16/32u2 Flash | Bootloader (4kb)                            | Program (4/12/28kb)    |
-|:----------------|:--------------------------------------------|:-----------------------|
-| Before          | DFU Bootloader (via Flip)                   | USB-Serial Firmware    |
-| After           | HoodLoader2 (CDC Bootloader + USB-Serial)   | Custom Sketch/Firmware |
+| 8/16/32u2 Flash | Bootloader (4kb)                               | Program (4/12/28kb)    |
+|:----------------|:-----------------------------------------------|:-----------------------|
+| Before          | DFU Bootloader (via Flip)                      | USB-Serial Firmware    |
+| After           | HoodLoader2 (CDC Bootloader + Fast USB-Serial) | Custom Sketch/Firmware |
 
 #####[16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:
 * 16kb flash (minus 4kb for the HoodLoader2) (8 for a 8u2, 32 for a 32u2)
@@ -54,10 +54,10 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 
 With HoodLoader 2.0.5 the Arduino Leonardo/Micro can be used as well:
 
-| 32u4 Flash      | Bootloader (4kb)                            | Program (28kb)         |
-|:----------------|:--------------------------------------------|:-----------------------|
-| Before          | CDC Bootloader (via Arduino  IDE)           | Custom Sketch/Firmware |
-| After           | HoodLoader2 (CDC Bootloader + USB-Serial)   | Custom Sketch/Firmware |
+| 32u4 Flash      | Bootloader (4kb)                               | Program (28kb)         |
+|:----------------|:-----------------------------------------------|:-----------------------|
+| Before          | CDC Bootloader (via Arduino  IDE)              | Custom Sketch/Firmware |
+| After           | HoodLoader2 (CDC Bootloader + Fast USB-Serial) | Custom Sketch/Firmware |
 
 ####[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):
 * Arduino IDE integration + programming with the 16u2 (USB-Core)
