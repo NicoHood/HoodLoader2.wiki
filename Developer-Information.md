@@ -10,7 +10,9 @@ Download from here:
 https://github.com/arduino/Arduino/issues/660#issuecomment-120433193
 
 Add the compiler temporary to your PATH variable before you compile.
-```PATH=~/bin/pkg-x86_64-unknown-linux-gnu/bin:$PATH```
+```
+PATH=~/bin/pkg-x86_64-unknown-linux-gnu/bin:$PATH
+```
 Add `-flto -fuse-linker-plugin` to your CC_FLAGS and LD_FLAGS.
 
 ###USB PID/VID
