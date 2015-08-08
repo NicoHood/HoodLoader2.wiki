@@ -11,7 +11,6 @@ GND      - GND
 5V       - 5V
 TX       - RX
 RX       - TX
-SCK      - SCK
 PIN 4    - 100nF Capacitor - RESET
 ```
 
