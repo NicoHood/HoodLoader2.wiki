@@ -29,7 +29,7 @@ Double check connections!
 
 Note: It might be possible that your ICSP header of the 16u2 is [flipped 180 degrees](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header) on some unofficial boards.
 
-*Recovery Buttons were removed in 2.0.5, you can ignore this.*
+*Recovery Buttons in the picture (7,8) were removed in 2.0.5, you can ignore this.*
 ![Connections](pictures/connections.jpg)
 
 ```
