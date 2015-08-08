@@ -8,7 +8,22 @@ In this case the 328/2560 acts as ISP with a the HoodLoader2.hex preloaded in PR
 #### 1. Prepare your Arduino
 First remove __all__ hardware/wires/usb-cable from your Arduino to ensure nothing is messing up the upload.
 Never change wires when the devices are powered! 
-Connect all wires like in the picture below. Double check connections!
+
+#### 2. Upload the installation sketch
+1. Connect your Arduino to your PC
+2. Select the Arduino Uno/Mega board like you are used to (do not select 16u2).
+3. Open the installation sketch [`HoodLoader2_Installation_Sketch.ino`](https://github.com/NicoHood/HoodLoader2/blob/master/tools/HoodLoader2_Installation_Sketch/HoodLoader2_Installation_Sketch.ino)
+4. Edit the Settings if needed (for Uno, Mega, 8u2 or 32u2 board for example).
+5. Upload the installation sketch to your Arduino Uno/Mega (Ctrl + U).
+6. Wait until it says "Done uploading". This may take a while.
+7. **Disconnect the Arduino from USB**
+
+#### 3. Wire up your Arduino
+
+Connect all wires like in the picture below when the Arduino is **plugged off*.
+Double check connections!
+
+![board-programmer](pictures/board-programmer.png)
 
 Note: It might be possible that your ICSP header of the 16u2 is [flipped 180 degrees](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header) on some unofficial boards.
 
@@ -33,15 +48,7 @@ PIN 8    - Force DFU upload
 PIN 7    - Force HoodLoader2 upload
 ```
 
-#### 2. Upload the installation sketch
-1. Connect your Arduino to your PC
-2. Select the Arduino Uno/Mega board like you are used to (do not select 16u2).
-3. Open the installation sketch [`HoodLoader2_Installation_Sketch.ino`](https://github.com/NicoHood/HoodLoader2/blob/master/tools/HoodLoader2_Installation_Sketch/HoodLoader2_Installation_Sketch.ino)
-4. Edit the Settings if needed (for 8u2 or 32u2 board for example).
-5. Upload the installation sketch to your Arduino Uno/Mega (Ctrl + U).
-6. Wait until it says "Done uploading". This may take a while.
 
-![board-programmer](pictures/board-programmer.png)
 
 #### 3. Burn the bootloader
 Once the installation sketch is uploaded to your main MCU you are able to burn the bootloader to your 16u2.
