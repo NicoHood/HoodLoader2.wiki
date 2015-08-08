@@ -24,6 +24,7 @@ Never change wires when the devices are powered!
 #### 3. Wire up your Arduino
 
 Connect all wires like in the picture below when the Arduino is **plugged off*.
+The 100nF capacitor is required. Lower/higher values might also work, it should just prevent the IO MCU from resetting.
 Double check connections!
 
 Note: It might be possible that your ICSP header of the 16u2 is [flipped 180 degrees](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header) on some unofficial boards.
