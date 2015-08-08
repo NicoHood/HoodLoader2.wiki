@@ -1,6 +1,6 @@
 In order to upload programs to a 328 or any other MCU you need to connect a few wires:
 
-**Do not forget the capacitor or it will not work!.**
+**Do not forget the capacitor or it wont work!**
 
 ![connections](pictures/Micro_Nano_bb.png)
 
