@@ -4,7 +4,7 @@ You can either use an official ISP or let your [Arduino Uno/Mega/Leonardo/Micro/
 You can also burn the original DFU bootloader (with USB-Serial) this way.
 Scroll down for 32u4 instructions
 
-###Arduino as ISP 8/16/32u2
+###Arduino as ISP to burn a 8/16/32u2
 Assuming you want to use a 2nd Arduino as ISP with the IDE follow these steps:
 
 Unplug both Arduinos from USB. Never change wires when the devices are powered!
@@ -45,7 +45,7 @@ unlock_bits=0x3F
 lock_bits=0x0F
 ```
 
-###32u4
+###Arduino as ISP to burn a 32u4
 ![Connections](pictures/32u4ISP.png)
 
 1. Follow [this tutorial](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP) to setup the ISP and other settings.
