@@ -50,6 +50,7 @@ You have 10 seconds (after plugging in) to enter the Serial Monitor to see some 
 
 For more help have a look [here](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ).
 
+*This no longer looks that complicated. You dont need to input anything, just wait and look at the output.*
 ![installation-sketch](pictures/installation-sketch.png)
 
 #### 5. Check bootloader installation
