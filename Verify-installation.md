@@ -12,7 +12,7 @@ See [this](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#does-no
 
 ```bash
 # Use this to check all connected devices
-lsusb | grep "ID 2341"
+lsusb -d 2341:
 
 # 16u2 in bootloader mode example:
 Bus 003 Device 122: ID 2341:0043 Arduino SA Uno R3 (CDC ACM)
