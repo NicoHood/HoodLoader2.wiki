@@ -5,7 +5,6 @@
  * b) [From another Arduino](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
  * c) [Burning via ISP](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
  * [Verify Installation](https://github.com/NicoHood/HoodLoader2/wiki/Verify-installation)
- * [Factory Defaults](https://github.com/NicoHood/HoodLoader2/wiki/Moving-back-to-factory-defaults)
 * [Software Installation](https://github.com/NicoHood/HoodLoader2/wiki/Software-Installation)
 * [Getting started](https://github.com/NicoHood/HoodLoader2/wiki/Getting-started)
  * [How to use reset](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset)
