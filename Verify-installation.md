@@ -11,6 +11,26 @@ See [this](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#does-no
 ###Linux
 
 ```bash
+# The easiest way to get information about your arduino is to run
+# And then plug in you arduino afterwards.
+# Make sure it is in bootloader mode (double tab reset)
+udevadm monitor --subsystem-match=usb --property | grep -E "REVISION|VENDOR|MODEL"
+
+# sample output:
+ID_MODEL_FROM_DATABASE=Uno R3 (CDC ACM)
+ID_VENDOR_FROM_DATABASE=Arduino SA
+ID_MODEL_FROM_DATABASE=Uno R3 (CDC ACM)
+ID_VENDOR_FROM_DATABASE=Arduino SA
+ID_MODEL=HoodLoader2_Uno
+ID_MODEL_ENC=HoodLoader2\x20Uno
+ID_MODEL_FROM_DATABASE=Uno R3 (CDC ACM)
+ID_MODEL_ID=0043
+ID_REVISION=0205
+ID_VENDOR=NicoHood
+ID_VENDOR_ENC=NicoHood
+ID_VENDOR_FROM_DATABASE=Arduino SA
+ID_VENDOR_ID=2341
+
 # Use this to check all connected devices
 lsusb -d 2341:
 
