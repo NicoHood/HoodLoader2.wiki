@@ -19,6 +19,19 @@ Bus 003 Device 122: ID 2341:0043 Arduino SA Uno R3 (CDC ACM)
 
 # 16u2 running sketch example:
 Bus 003 Device 121: ID 2341:484c Arduino SA
+
+# To check if the connected device is a HoodLoader device
+# Plug your Arduino in and run:
+dmesg | tail
+
+# example output:
+[13129.089557] usb 3-10.4.4: new full-speed USB device number 122 using xhci_hcd
+[13129.195962] usb 3-10.4.4: New USB device found, idVendor=2341, idProduct=0043
+[13129.195971] usb 3-10.4.4: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[13129.195975] usb 3-10.4.4: Product: HoodLoader2 Uno
+[13129.195979] usb 3-10.4.4: Manufacturer: NicoHood
+[13129.196258] usb 3-10.4.4: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
+[13129.197168] cdc_acm 3-10.4.4:1.0: ttyACM0: USB ACM device
 ```
 
 If everything is okay you may remove the wires now (plug it out first to not destroy anything).
