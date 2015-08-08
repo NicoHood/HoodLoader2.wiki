@@ -39,4 +39,5 @@ But I guess you want to! You may implement your own connection protocol.
 If you have a look at the picture above again, you can see that both MCUs are connected via Hardware Serial.
 You can use this to exchange data between the two boards (use HW Serial1 for the USB MCU).
 
-With HID Project 2.2 I provide a so called HID Bridge that does the job for you. All you have to do is to upload the receiver code to the USB MCU once and then only upload your sketch to the I/O MCU which can control the USB MCU with the normal Keyboard APIs etc. Will do some more documentation when its done...
+~~With HID Project 2.2 I provide a so called HID Bridge that does the job for you. All you have to do is to upload the receiver code to the USB MCU once and then only upload your sketch to the I/O MCU which can control the USB MCU with the normal Keyboard APIs etc. Will do some more documentation when its done...~~
+Still TODO

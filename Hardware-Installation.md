@@ -14,6 +14,6 @@ HoodLoader2 is not (yet) compatible with Arduino Due. This would require a few b
 * [b) Burn it from any other Arduino with the installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
 * [c) Burn with an ISP (advanced users)](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
 
-| a) | b) and c)|
+| a) Uno/Mega | b) and c) Uno/Mega/Leonardo/Micro|
 |---|---|
 |[[pictures/connections.jpg | width = 250px ]]|[[pictures/ArduinoISP.jpg | width = 250px ]]|

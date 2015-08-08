@@ -4,7 +4,7 @@ You can either use an official ISP or let your [Arduino Uno/Mega/Leonardo/Micro/
 You can also burn the original DFU bootloader (with USB-Serial) this way.
 Scroll down for 32u4 instructions
 
-###Arduino as ISP
+###Arduino as ISP to burn a 8/16/32u2
 Assuming you want to use a 2nd Arduino as ISP with the IDE follow these steps:
 
 Unplug both Arduinos from USB. Never change wires when the devices are powered!
@@ -45,8 +45,24 @@ unlock_bits=0x3F
 lock_bits=0x0F
 ```
 
-###32u4
-![Connections](https://cloud.githubusercontent.com/assets/10388645/8991887/b0a59712-36fb-11e5-9c30-8680e57643c5.png)
+###Arduino as ISP to burn a 32u4
+Assuming you want to use a 2nd Arduino as ISP with the IDE follow these steps:
+
+Unplug both Arduinos from USB. Never change wires when the devices are powered!
+Connect all wires from the 2nd Arduinos main MCU to the 16u2. You also need to connect 5V-5V and GND-GND to power the board. Unplug the USB cable of the Arduino you are flashing. In this case you do not need the capacitor which we use in the standalone version.
+
+![Connections](pictures/32u4ISP.png)
+
+```
+Pin connections:
+328/2560 - 32u4
+GND      - GND
+5V       - 5V
+MOSI     - MOSI
+MISO     - MISO
+SCK      - SCK
+PIN 10   - 32u4 RESET
+```
 
 1. Follow [this tutorial](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP) to setup the ISP and other settings.
 2. Select under `Tools > Board` HoodLoader2 32u4

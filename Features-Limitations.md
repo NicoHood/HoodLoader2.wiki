@@ -20,9 +20,9 @@ With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can 
  * EEPROM programming support for 32u2 only (since 2.0.5)
 * No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega/Leonardo/Micro drivers)
 * Self flashing sketch to burn the HoodLoader2 with a standalone or 2nd Arduino (modified version from Nick Gammon)
-* Software integration for the [HID Project](https://github.com/NicoHood/HID)
+* [HID Project](https://github.com/NicoHood/HID) compatible
 
-####8/16/32u2
+####8/16/32u2 Uno/Mega
 
 **Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
 and some online shops even sell the bigger 32u2 (I've got two of them :D).
@@ -50,7 +50,7 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 * No analogue pins
 * No USB-Serial bridge at baud 57600 possible, used for CDC self reprogramming
 
-####32u4
+####32u4 Leonardo/Micro
 
 With HoodLoader 2.0.5 the Arduino Leonardo/Micro can be used as well:
 
