@@ -12,18 +12,19 @@ Never change wires when the devices are powered!
 #### 2. Upload the installation sketch
 1. Connect your Arduino to your PC
 2. Select the Arduino Uno/Mega board like you are used to (do not select 16u2).
-3. Open the installation sketch [`HoodLoader2_Installation_Sketch.ino`](https://github.com/NicoHood/HoodLoader2/blob/master/tools/HoodLoader2_Installation_Sketch/HoodLoader2_Installation_Sketch.ino)
+3. Open the installation sketch [`Installation_Sketch.ino`](https://github.com/NicoHood/HoodLoader2/blob/master/Installation_Sketch/Installation_Sketch.ino)
 4. Edit the Settings if needed (for Uno, Mega, 8u2 or 32u2 board for example).
 5. Upload the installation sketch to your Arduino Uno/Mega (Ctrl + U).
 6. Wait until it says "Done uploading". This may take a while.
 7. **Disconnect the Arduino from USB**
 
+*Sketch might look different in newer versions*
+![board-programmer](pictures/board-programmer.png)
+
 #### 3. Wire up your Arduino
 
 Connect all wires like in the picture below when the Arduino is **plugged off*.
 Double check connections!
-
-![board-programmer](pictures/board-programmer.png)
 
 Note: It might be possible that your ICSP header of the 16u2 is [flipped 180 degrees](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header) on some unofficial boards.
 
