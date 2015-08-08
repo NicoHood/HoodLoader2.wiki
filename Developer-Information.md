@@ -5,11 +5,12 @@ You can compile the bootloader with a Raspberry Pi, Ubuntu or Windows yourself. 
 HoodLoader2.0.3 compiles with 3958(+2 for Mega) bytes with avr-gcc 4.7.2
 and with 3908(+2 for Mega) bytes with avr-gcc 4.8.1.
 
-####How to use AVR-GCC 5.1 with TLO
+####How to use AVR-GCC 5.1 with LTO (required for 2.0.5)
 Download from here:
 https://github.com/arduino/Arduino/issues/660#issuecomment-120433193
 
-Add the compiler temporary to your PATH variable. `PATH=~/bin/pkg-x86_64-unknown-linux-gnu/bin:$PATH`
+Add the compiler temporary to your PATH variable before you compile.
+```PATH=~/bin/pkg-x86_64-unknown-linux-gnu/bin:$PATH```
 Add `-flto -fuse-linker-plugin` to your CC_FLAGS and LD_FLAGS.
 
 ###USB PID/VID
