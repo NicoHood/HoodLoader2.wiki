@@ -32,6 +32,9 @@ dmesg | tail
 [13129.195979] usb 3-10.4.4: Manufacturer: NicoHood
 [13129.196258] usb 3-10.4.4: ep 0x82 - rounding interval to 1024 microframes, ep desc says 2040 microframes
 [13129.197168] cdc_acm 3-10.4.4:1.0: ttyACM0: USB ACM device
+
+# If you upload programs via AVR-Dude you can see the version number (might need verbose output):
+Found programmer: Id = "HL2.0.5"; type = S
 ```
 
 If everything is okay you may remove the wires now (plug it out first to not destroy anything).
