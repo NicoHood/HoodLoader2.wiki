@@ -1,5 +1,5 @@
 **[Documentation (Home)](https://github.com/NicoHood/HoodLoader2/wiki)**
-* [Features/Limitations](https://github.com/NicoHood/HoodLoader2/wiki/Features-Limitations)
+* [Overview](https://github.com/NicoHood/HoodLoader2/wiki/Overview)
 * [Hardware Installation](https://github.com/NicoHood/HoodLoader2/wiki/Hardware-Installation)
  * a) [Installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Installation-sketch-%28standalone-Arduino-Uno-Mega%29)
  * b) [From another Arduino](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
