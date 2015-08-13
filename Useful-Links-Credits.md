@@ -16,3 +16,9 @@
 * [IRLremote is also HoodLoader2 compatible](https://github.com/NicoHood/IRLremote)
 * [Hackaday post about HoodLoader2](http://hackaday.com/2014/11/30/using-the-second-microcontroller-on-an-arduino)
 * See http://nicohood.wordpress.com/ for more tutorials, projects and contact.
+
+Press
+-----
+
+* [Hackaday](http://hackaday.com/2014/11/30/using-the-second-microcontroller-on-an-arduino/)
+* [Atmel Blog](http://blog.atmel.com/2014/12/01/using-the-power-of-two-mcus-on-an-arduino-board/)
