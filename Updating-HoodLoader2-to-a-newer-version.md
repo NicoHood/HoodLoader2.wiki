@@ -7,7 +7,7 @@
 Read the updating instructions again carefully since they might have changed.
 
 ####Updating to HoodLoader 2.0.5
-A few major changes were made (uploading speed, BootKey) so you need to update your bootloader and software in order to use the newer features. The HID Project will soon be optional and the u2 Series patch will hopefully be applied to the Arduino core.
+A few major changes were made (uploading speed, BootKey) so you need to update your bootloader and software in order to use the newer features. The HID Project is now optional.
 
 ##### Moving back to factory defaults
 If you ever want to reset your Arduino to its defaults you need to burn the old bootloader. You can so this with the Installation sketch or an ISP. See the normal hardware installation instruction, just select DFU + USB-Serial as bootloader.
