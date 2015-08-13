@@ -22,10 +22,14 @@ This way you can program your 16u2 with custom Arduino IDE sketches and even use
 #####Revert to factory state
 Once a program is loaded to the 16u2 it runs by default. If you want to "revert" this, you can delete the sketch via avrdude.
 This way the bootloader (HL2) runs and you can use the USB-Serial Bridge.
-If this is too complicated for you just upload the [RunBootloader](https://github.com/NicoHood/HID/blob/master/examples/Projects/HoodLoader2_RunBootloader/HoodLoader2_RunBootloader.ino) example to your Arduino and it will return to the bootloader again every startup.
+If this is too complicated for you just upload the RunBootloader example to your Arduino and it will return to the bootloader again every startup.
 Once you are in bootloader mode the 16u2 functions the same as the normal USB-Serial bridge.
+
 However it is not a real factory reset, it just removed the uploaded program.
-To fully move back to factory defaults [see this](https://github.com/NicoHood/HoodLoader2/wiki/Moving-back-to-factory-defaults).
+If you ever want to reset your Arduino to its defaults you need to burn the old bootloader. You can do this with the Installation sketch or an ISP. See the normal hardware installation instruction, just select DFU + USB-Serial as bootloader.
+
+####Updating to HoodLoader 2.0.5
+A few major changes were made (uploading speed, BootKey) so you need to update your bootloader (v2.0.5) and software (IDE 1.6.6+) in order to use the newer features. The HID Project is now optional.
 
 #####Does it work with cheaper clones?
 Yes it should work the same. It might happen that you do not have a 16u2 chip on your board at all, for the very cheap onces.
