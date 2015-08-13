@@ -6,11 +6,14 @@ The original idea was to **flash the 8/16/32u2 with custom programs, also via th
 HoodLoader2 comes with full Arduino compatible USB-Core ([since 1.6.6](https://github.com/arduino/Arduino/pull/3640))
 to create your very own custom programs with the normally unused 16u2 USB chip.
 
+With the [HID Project](https://github.com/NicoHood/HID) you can also use additional functions
+like **Gamepad, Consumer/Media Keys, System Keys, Absolute Mouse, NKRO Keyboard and more.**
+
 With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can **use an Arduino (Pro) Micro together with a Pro Mini** for example and get the best out of both MCUs. See wiki information on [how to connect them together](https://github.com/NicoHood/HoodLoader2/wiki/HoodLoader2-32u4-Usage) properly.
 
 ![HoodLoader2](pictures/header.jpg)
 
-####HoodLoader2 features:
+###HoodLoader2 features:
 * Bootloader features:
  * CDC Bootloader for the 8u2/16u2/32u2/32u4 (to upload .hex files via avr-dude/Arduino IDE to the USB MCU)
  * Fast USB-Serial Bridge (to  upload .hex files via avr-dude/Arduino IDE to the 328/2560 I/O MCU)
@@ -22,7 +25,7 @@ With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can 
 * Self flashing sketch to burn the HoodLoader2 with a standalone or 2nd Arduino (modified version from Nick Gammon)
 * [HID Project](https://github.com/NicoHood/HID) compatible
 
-####8/16/32u2 Uno/Mega
+###8/16/32u2 Uno/Mega
 
 **Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
 and some online shops even sell the bigger 32u2 (I've got two of them :D).
@@ -34,7 +37,7 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 | Before          | DFU Bootloader (via Flip)                      | USB-Serial Firmware    |
 | After           | HoodLoader2 (CDC Bootloader + Fast USB-Serial) | Custom Sketch/Firmware |
 
-#####[16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:
+####[16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:
 * 16kb flash (minus 4kb for the HoodLoader2) (8 for a 8u2, 32 for a 32u2)
 * 500 bytes Ram 8u2 and 16u2 (1000 bytes Ram for a 32u2)
 * 500 bytes EEPROM 8u2 and 16u2 (1000 bytes EEPROM for a 32u2)
@@ -50,7 +53,7 @@ HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact 
 * No analogue pins
 * No USB-Serial bridge at baud 57600 possible, used for CDC self reprogramming
 
-####32u4 Leonardo/Micro
+###32u4 Leonardo/Micro
 
 With HoodLoader 2.0.5 the Arduino Leonardo/Micro can be used as well:
 
@@ -58,14 +61,3 @@ With HoodLoader 2.0.5 the Arduino Leonardo/Micro can be used as well:
 |:----------------|:-----------------------------------------------|:-----------------------|
 | Before          | CDC Bootloader (via Arduino  IDE)              | Custom Sketch/Firmware |
 | After           | HoodLoader2 (CDC Bootloader + Fast USB-Serial) | Custom Sketch/Firmware |
-
-####[HID Project](https://github.com/NicoHood/HID) features (for HoodLoader2):
-* Arduino IDE integration + programming with the 16u2 (USB-Core)
-* IDE examples for HID devices (Mouse, Keyboard, Gamepad, Media/System Keys)
-* IDE example for a working Serial + Keyboard demonstration
-* IDE example for PWM demonstration
-* IDE example USB-Serial demo (equal to original firmware)
-* IDE example for 16u2 as ISP
-* IDE example for 16u2 - 328/2560 communication (HoodLoader1 technique)
-* IDE example for 16u2 - 328/2560 communication via newer HID Bridge
-* Newer features are listed in the [HID Project wiki](https://github.com/NicoHood/HID/wiki/Features) itself.
