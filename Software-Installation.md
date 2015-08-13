@@ -28,19 +28,9 @@ Remove the '-master' postfix.
 
 ![sketchbook installation](pictures/installation.png)
 
-##### 3. Installing HID Project
+##### 3. Installing Arduino IDE 1.6.6 (or higher)
+Arduino IDE 1.6.6 [added support for the u2 Series](https://github.com/arduino/Arduino/pull/3640).
+You can download it from [here](https://www.arduino.cc/en/Main/Software). Currently you need to download the hourly build to get 1.6.6.
 
-To actually use the USB functions you need a working USB-Core for the Arduino IDE. At the moment the Arduino IDE does not natively support the u2 series.
-
-~~Therefore you need to get the new USB-Core with the HID Project. The HID Project also adds new HID Devices to your USB-Core and some more improvements.
-(The HID Project can also be used for Arduino Leonardo/Micro and HoodLoader1.)~~
-
-~~Go to the [HID Project](https://github.com/NicoHood/HID) page to get the newest Arduino USB-Core for the 16u2.
-Follow the installation instructions __carefully__ and **try out the HoodLoader 2 related examples**.
-If you update the HID Project files also ensure you have the newest HoodLoader2 board definition files.~~
-
-Download this PR of the Arduino IDE instead (will be merged soon hopefully)
-https://github.com/arduino/Arduino/pull/3640
-
-You should now have installed the bootloader itself, drivers, HL2 board definitions and HID Project.
+You should now have installed the bootloader itself, drivers, HL2 board definitions and the newest IDE.
 **Continue reading with the [getting started page](https://github.com/NicoHood/HoodLoader2/wiki/Getting-started).**
