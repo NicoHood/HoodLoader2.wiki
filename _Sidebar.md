@@ -15,7 +15,6 @@
  * [HID Bridge (soon)](https://github.com/NicoHood/HoodLoader2/wiki/HID-Bridge)
 * [Update HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/Updating-HoodLoader2-to-a-newer-version)
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ)
-* [Known Bugs](https://github.com/NicoHood/HoodLoader2/wiki/Known-Bugs)
 
 **Additional Information**
  * [Hoodpedia](https://github.com/NicoHood/HoodLoader2/wiki/Hoodpedia)
