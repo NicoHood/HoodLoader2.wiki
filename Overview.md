@@ -24,6 +24,7 @@ With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can 
 * No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega/Leonardo/Micro drivers)
 * Self flashing sketch to burn the HoodLoader2 with a standalone or 2nd Arduino (modified version from Nick Gammon)
 * [HID Project](https://github.com/NicoHood/HID) compatible
+* Also see 32u4 improvements/changes below
 
 ###8/16/32u2 - Uno/Mega
 
@@ -61,3 +62,11 @@ With HoodLoader 2.0.5 the Arduino Leonardo/Micro can be used as well:
 |:----------------|:-----------------------------------------------|:-----------------------|
 | Before          | CDC Bootloader (via Arduino  IDE)              | Custom Sketch/Firmware |
 | After           | HoodLoader2 (CDC Bootloader + Fast USB-Serial) | Custom Sketch/Firmware |
+
+#### Improvements/Changes compared to old Leonardo Bootloader:
+* Saved BootKey in unproblematic RAMEND
+* Does a full Watchdog reset after reprogramming (no wrong USB clock settings)
+* Changed uploading speed to 1200 instead of 57600
+* Adds Fast USB-Serial for up to 2M full duplex
+* Can program external MCU via pin 4 reset
+* Different reset mechanism
