@@ -3,7 +3,7 @@ HoodLoader2 is a __bootloader__ not a firmware. It replaces the standard (DFU fo
 The CDC bootloader allows to **reprogram the 8/16/32u2/32u4** (USB MCU) while the **Fast USB-Serial bridge** allows to reprogram external microcontrollers (I/O MCU) such as the 328/2560. All MCUs will work with full duplex 2M baudrate, except baud ~~57600~~ 1200(since 2.0.5) which is used for the CDC bootloader!
 
 The original idea was to **flash the 8/16/32u2 with custom programs, also via the Arduino IDE**.
-HoodLoader2 comes with full Arduino compatible USB-Core (see [HID Project](https://github.com/NicoHood/HID))
+HoodLoader2 comes with full Arduino compatible USB-Core ([since 1.6.6](https://github.com/arduino/Arduino/pull/3640))
 to create your very own custom programs with the normally unused 16u2 USB chip.
 
 With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can **use an Arduino (Pro) Micro together with a Pro Mini** for example and get the best out of both MCUs. See wiki information on [how to connect them together](https://github.com/NicoHood/HoodLoader2/wiki/HoodLoader2-32u4-Usage) properly.
