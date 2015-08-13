@@ -10,7 +10,7 @@
  * [How to use reset](https://github.com/NicoHood/HoodLoader2/wiki/How-to-use-reset)
  * [Uploading programs](https://github.com/NicoHood/HoodLoader2/wiki/Uploading-programs)
  * [HL2 32u4 usage](https://github.com/NicoHood/HoodLoader2/wiki/HoodLoader2-32u4-Usage)
- * [4 Pin Header](https://github.com/NicoHood/HoodLoader2/wiki/4-Pin-Header)
+ * [16u2 4 Pin Header](https://github.com/NicoHood/HoodLoader2/wiki/4-Pin-Header)
  * [Uno/Mega 16u2 Pinout](https://github.com/NicoHood/HoodLoader2/wiki/Arduino-Uno-Mega-16u2-Pinout)
  * [HID Bridge (soon)](https://github.com/NicoHood/HoodLoader2/wiki/HID-Bridge)
 * [Update HoodLoader2](https://github.com/NicoHood/HoodLoader2/wiki/Updating-HoodLoader2-to-a-newer-version)
