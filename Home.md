@@ -1,7 +1,7 @@
 ####Welcome to the HoodLoader2 wiki!
 
 Click the links on the sidebar to navigate.
-Please **read carefully** through all steps.
+Please **read carefully** through all steps from the beginning.
 They are ordered from the top to the bottom on the right sidebar.
 This avoids a lot of problems and confusions.
 
