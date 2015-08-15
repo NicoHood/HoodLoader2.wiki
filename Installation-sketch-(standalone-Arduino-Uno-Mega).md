@@ -1,4 +1,4 @@
-This installation method is designed to work with a **single Arduino Uno/Mega**.
+This installation method is designed to work with a **single Arduino Uno/Mega**, no special stuff needed.
 To install a bootloader in general you would need an ISP (In system programmer).
 Most of you (me too) do not own a professional ISP so we will use a trick here.
 
