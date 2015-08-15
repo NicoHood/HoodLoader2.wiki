@@ -1,18 +1,16 @@
 You can now use the 16u2 as normal Arduino USB board like a Leonardo/Micro/Teensy with the Arduino IDE.
-Therefore you need to get some software and install it properly. Arduino IDE 1.6 or higher is recommended.
+Therefore you need to get some software and install it properly. Arduino IDE 1.6.6 or higher is required.
 
 ### 1. CDC Driver installation (Windows 7/8 only):
-You have to install new drivers since it will conflict with the official drivers due to new USB functions (it will use a different PID/VID).
+You have to install new drivers for the 8/16/32u2 if you want to use its USB functions. This is because it uses different USB PID/VIDs to enumerate as different device like the Leonardo for example.
 
-The driver file is named *HoodLoader2.inf*. Right click the file and hit install.
-[How to install unsigned drivers for Windows 8/8.1](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8).
+**This is not required for the 32u4 or Windows10/Mac/Linux users.**
 
-![Driver installation](pictures/InstallDriver.png)
+Before I used an own driver file named HoodLoader2.inf, but there are [some problems with unsigned drivers under Windows8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8). To install a signed driver instead please use the [Teensy driver](https://www.pjrc.com/teensy/serial_install.exe) which works for **every** USB Serial device.
 
-If you don't want to install the unsigned driver, as an alternative you can also install the [Teensy driver](https://www.pjrc.com/teensy/serial_install.exe) which works for **every** USB Serial device.
-The Teensy driver recognizes any CDC USB device as Teensy USB-Serial
+The Teensy driver recognizes any CDC USB device as "Teensy USB-Serial"
 (and not as HoodLoader2) if no other driver is installed.
-This might be useful if you plan to change the PID/VID for developing.
+This is also useful if you plan to change the PID/VID for developing.
 
 ### 2. Installing board definitions
 
