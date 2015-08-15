@@ -56,6 +56,3 @@ dmesg | tail
 # If you upload programs via AVR-Dude you can see the version number (might need verbose output):
 Found programmer: Id = "HL2.0.5"; type = S
 ```
-
-If everything is okay you may remove the wires now (plug it out first to not destroy anything).
-**Keep on reading** on how to [install the board definition files](https://github.com/NicoHood/HoodLoader2/wiki/Software-Installation) and use the HoodLoader2.
