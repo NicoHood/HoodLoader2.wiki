@@ -1,6 +1,6 @@
 This installation method is designed to work with a **single Arduino Uno/Mega**.
 To install a bootloader in general you would need an ISP (In system programmer).
-Most of you (me too) down own a professional ISP so we will use a trick here.
+Most of you (me too) do not own a professional ISP so we will use a trick here.
 
 We use a modified version of Nick Gammon's [Atmega Board Programmmer](https://github.com/nickgammon/arduino_sketches).
 In this case the 328/2560 acts as ISP with a the HoodLoader2.hex preloaded in PROGMEM.
