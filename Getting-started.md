@@ -11,7 +11,7 @@ The I/O MCU is the one you always used before. You can attach shields etc.
 What I do with HoodLoader2 is to provide a way to reprogram the USB MCU
 (with the Arduino IDE as well) and make something useful out of it.
 This comes with the addition of still being able to reprogram the I/O MCU within bootloader mode.
-Here is a comparison of both MCUs:
+Here is a comparison of both MCUs (32u4 excluded here):
 
 | USB MCU | I/O MCU |
 |---|---|
@@ -25,7 +25,7 @@ Here is a comparison of both MCUs:
 
 You could see it this way:
 The USB MCU is an independent smaller version of the Arduino Leonardo (less ram, flash, pins etc).
-And the I/O MCU is just the one you used before.
+And the I/O MCU is just the one you used before. 32u4 support was added with version 2.0.5 which makes HoodLoader2 even more powerful.
 
 So what we are doing here is to program the USB MCU separately with custom code.
 Both of them are running **independent** from each other.
@@ -37,7 +37,4 @@ You'd have to upload and compile two different programs for two different MCUs a
 Therefore you cannot simply control the USB functions of the USB MCU from the I/O MCU.
 But I guess you want to! You may implement your own connection protocol.
 If you have a look at the picture above again, you can see that both MCUs are connected via Hardware Serial.
-You can use this to exchange data between the two boards (use HW Serial1 for the USB MCU).
-
-~~With HID Project 2.2 I provide a so called HID Bridge that does the job for you. All you have to do is to upload the receiver code to the USB MCU once and then only upload your sketch to the I/O MCU which can control the USB MCU with the normal Keyboard APIs etc. Will do some more documentation when its done...~~
-Still TODO
+You can use this to exchange data between the two boards (use HW Serial1 for the USB MCU). Also see [HID Bridge](https://github.com/NicoHood/HoodLoader2/wiki/HID-Bridge)
