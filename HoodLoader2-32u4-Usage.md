@@ -1,4 +1,6 @@
 With HoodLoader2.0.5 you can now also use the atmega32u4. This means you can combine a Leonardo/Micro with a 2nd IO MCU like a Pro Mini or Nano. This gives you two very powerful MCUs which can perfectly work together. How they interact with each other (Serial, I2C, SPI) is up to you.
+
+### Connections
 In order to upload programs to a 328 or any other MCU you need to connect a few wires:
 
 **Do not forget the capacitor or it wont work!**
