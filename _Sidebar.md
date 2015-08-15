@@ -12,6 +12,7 @@
  * [Uno/Mega 16u2 Pinout](https://github.com/NicoHood/HoodLoader2/wiki/Arduino-Uno-Mega-16u2-Pinout)
  * [16u2 4 Pin Header](https://github.com/NicoHood/HoodLoader2/wiki/4-Pin-Header)
  * [HoodLoader2 32u4 usage](https://github.com/NicoHood/HoodLoader2/wiki/HoodLoader2-32u4-Usage)
+* Examples
  * [HID Bridge (soon)](https://github.com/NicoHood/HoodLoader2/wiki/HID-Bridge)
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ)
 
