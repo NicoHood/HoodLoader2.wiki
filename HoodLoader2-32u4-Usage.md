@@ -3,9 +3,9 @@ With HoodLoader2.0.5 you can now also use the atmega32u4. This means you can com
 ### Connections
 In order to upload programs to a 328 or any other MCU you need to connect a few wires:
 
-**Do not forget the capacitor or it wont work!**
-
 ![connections](pictures/Micro_Nano_bb.png)
+
+**Do not forget the capacitor or it wont work!**
 
 ```
 Pin connections:
