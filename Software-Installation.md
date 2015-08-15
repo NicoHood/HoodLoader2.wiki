@@ -22,6 +22,7 @@ https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_H
 
 ####b) Manual Installation
 To get the 16u2 board definitions for uploading, copy this HoodLoader2 folder into your sketchbook like this: *sketchbook/hardware/HoodLoader2/*
+
 Remove the '-master' postfix.
 
 ![sketchbook installation](pictures/installation.png)
