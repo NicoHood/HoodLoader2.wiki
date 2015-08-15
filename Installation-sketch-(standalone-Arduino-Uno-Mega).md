@@ -23,7 +23,7 @@ Never change wires when the devices are powered!
 
 #### 3. Wire up your Arduino
 
-Connect all wires like in the picture below when the Arduino is **plugged off*.
+Connect all wires like in the picture below when the Arduino is **plugged off**.
 The 100nF capacitor is required. Lower/higher values might also work, it should just prevent the IO MCU from resetting.
 Double check connections!
 
