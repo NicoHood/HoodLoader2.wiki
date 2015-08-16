@@ -25,6 +25,8 @@ Build URL: `https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/packag
 5. Select one of the boards under **HoodLoader2 Boards** in Tools->Board menu
 6. Compile/Upload as usual
 
+![boards manager installation](pictures/boards_manager.png)
+
 ####b) Manual Installation
 To get the HooddLoader2 board definitions for uploading, copy the extracted HoodLoader2 folder into your sketchbook like this: *sketchbook/hardware/HoodLoader2/*
 
