@@ -11,7 +11,8 @@ See [this](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#does-no
 ###Linux
 
 ```bash
-# The easiest way to get information about your arduino is to run the command below
+# The easiest way to get information about your arduino
+# is to run the command below
 # and then plug in you arduino afterwards.
 # Make sure it is in bootloader mode (double tab reset)
 udevadm monitor --subsystem-match=usb --property | grep -E "REVISION|VENDOR|MODEL"
