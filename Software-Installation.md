@@ -15,13 +15,18 @@ This is also useful if you plan to change the PID/VID for developing.
 ### 2. Installing board definitions
 
 ####a) Installation via Boards Manager
-See [this Adafruit tutorial](https://learn.adafruit.com/add-boards-arduino-v164?view=all)
-on how to install additional boards/cores. Instead of using their .json url use this one:
 
-https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
+Build URL: `https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json`
+
+1. Open the **Preferences** of the Arduino IDE.
+2. Add the Build URL above in the **Additional Boards Manager URLs** field, and click OK.
+3. Open the **Boards Manager** (menu Tools->Board->Board Manager...)
+4. Install **HoodLoader2**
+5. Select one of the boards under **HoodLoader2 Boards** in Tools->Board menu
+6. Compile/Upload as usual
 
 ####b) Manual Installation
-To get the 16u2 board definitions for uploading, copy this HoodLoader2 folder into your sketchbook like this: *sketchbook/hardware/HoodLoader2/*
+To get the HooddLoader2 board definitions for uploading, copy the extracted HoodLoader2 folder into your sketchbook like this: *sketchbook/hardware/HoodLoader2/*
 
 Remove the '-master' postfix.
 
