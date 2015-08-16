@@ -80,16 +80,19 @@ unlock_bits=0x3F
 lock_bits=0x2F
 ```
 
+#### Use a HoodLoader2 device as ISP
+The 16u2 on the Arduino Uno/Mega dont have a pin 10 broken out. Use pin 4 instead.
+If you use a 32u4 with HoodLoader2 you also want to use Pin4 instead of pin 10.
+
 ###Setup your Arduino as ISP
-1. Select the **Arduino board that acts as ISP** (menu Tools->Board->Uno/Mega/...)
+1. Select the **Arduino board that acts as ISP** `Tools > Board > Uno/Mega/...`
 2. Upload the **[Arduino as ISP sketch](https://github.com/NicoHood/HoodLoader2/blob/master/examples/ArduinoISP/ArduinoISP.ino)** from HoodLoader2/examples
 
 ![ArduinoISP](pictures/ArduinoISP.png)
 
 ###Burning the bootloader
 
-1. Follow [this tutorial](https://github.com/NicoHood/HID/wiki/Arduino-as-ISP) to setup the ISP and other settings.
-2. Select under `Tools > Board` HoodLoader2 16u2
-3. In the `Tools > Bootloader` menu  select HoodLoader2 Uno, Mega (or DFU)
-4. In the `Tools > Programmer` menu select Arduino as ISP (Leonardo).
-5. Hit under `Tools` "Burn Bootloader".
+1. Select under `Tools > Board` the to be flashed Arduino (HoodLoader2 16u2)
+2. In the `Tools > Bootloader` menu  select HoodLoader2 Uno, Mega (or DFU)
+3. In the `Tools > Programmer` menu select Arduino as ISP (8/16/32u2/32u4).
+4. Hit under `Tools` "Burn Bootloader".
