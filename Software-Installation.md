@@ -8,6 +8,8 @@ You have to install new drivers for the 8/16/32u2 if you want to use its USB fun
 
 Before I used an own driver file named HoodLoader2.inf, but there are [some problems with unsigned drivers under Windows8](https://learn.sparkfun.com/tutorials/disabling-driver-signature-on-windows-8/disabling-signed-driver-enforcement-on-windows-8). To install a signed driver instead please use the [Teensy driver](https://www.pjrc.com/teensy/serial_install.exe) which works for **every** USB Serial device.
 
+![Teensy Driver](https://cloud.githubusercontent.com/assets/6888294/9301543/8229fec8-44cf-11e5-8989-a5e0d4ef8d24.png)
+
 The Teensy driver recognizes any CDC USB device as "Teensy USB-Serial"
 (and not as HoodLoader2) if no other driver is installed.
 This is also useful if you plan to change the PID/VID for developing.
