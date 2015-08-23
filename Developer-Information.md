@@ -15,6 +15,11 @@ PATH=~/bin/pkg-x86_64-unknown-linux-gnu/bin:$PATH
 ```
 Add `-flto -fuse-linker-plugin` to your CC_FLAGS and LD_FLAGS.
 
+Make sure avr-libc is installed
+```bash
+sudo apt-get install avr-libc
+```
+
 ##USB PID/VID
 
 The HoodLoader2 itself uses the official Arduinos VID and PID.
