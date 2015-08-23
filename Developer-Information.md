@@ -1,6 +1,6 @@
 ##How to compile the bootloader
 
-You can compile the bootloader with a Raspberry Pi, Ubuntu or Windows yourself. Everything you need is covered [here (avr-gcc 4.7.2, 4.8.1 and 4.9.2 as well!)](https://nicohood.wordpress.com/2015/01/24/how-to-cross-compile-avr-programs-with-raspberry-pi/). See [this tutorial](https://nicohood.wordpress.com/2015/01/24/installing-avr-gcc-4-8-1-and-arduino-ide-1-6-on-raspberry-pi/) on how to get the newer 4.8.1 for raspberry pi and [this tutorial](https://nicohood.wordpress.com/2015/02/20/compiling-with-avr-gcc-4-9-2-under-windows/) to get the newest 4.9.2 for Windows.
+You can compile the bootloader with a Raspberry Pi, Ubuntu or Windows yourself. Everything you need is covered [here (avr-gcc 4.7.2, 4.8.1 and 4.9.2 as well!)](https://github.com/NicoHood/NicoHood.github.io/wiki/How-to-%28cross-%29compile-AVR-programs-with-Raspberry-Pi). See [this tutorial](https://github.com/NicoHood/NicoHood.github.io/wiki/Installing-avr-gcc-4.8.1-and-Arduino-IDE-1.6-on-Raspberry-Pi) on how to get the newer 4.8.1 for raspberry pi and [this tutorial](https://github.com/NicoHood/NicoHood.github.io/wiki/Compiling-with-avr-gcc-4.9.2-under-Windows) to get the newest 4.9.2 for Windows.
 
 HoodLoader2.0.3 compiles with 3958(+2 for Mega) bytes with avr-gcc 4.7.2
 and with 3908(+2 for Mega) bytes with avr-gcc 4.8.1.
