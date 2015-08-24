@@ -1,7 +1,7 @@
 Welcome to the HoodLoader2 wiki!
 
 Click the links on the sidebar to navigate.
-Please **read carefully** through all steps from the beginning before asking how to use this project.
+Please read carefully through all steps from the beginning before asking how to use this project.
 Everything should be documented properly.
 
 I always try to make the instructions as clear as possible.
