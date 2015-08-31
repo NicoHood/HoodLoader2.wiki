@@ -21,6 +21,7 @@ With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can 
  * Up to 2M baud rate, full duplex (since 2.0.5)
  * Also supports AtMega32u4 (no lock byte support, since 2.0.5)
  * EEPROM programming support for 32u2 only (since 2.0.5)
+ * Fixes [garbage byte](https://github.com/arduino/Arduino/pull/3500#issuecomment-136174825)
 * No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega/Leonardo/Micro drivers)
 * Self flashing sketch to burn the HoodLoader2 with a standalone or 2nd Arduino (modified version from Nick Gammon)
 * [HID Project](https://github.com/NicoHood/HID) compatible
