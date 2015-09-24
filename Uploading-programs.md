@@ -46,6 +46,9 @@ avrdude.exe -C avrdude.conf -p atmega16u2 -c avr109 -b 57600 -P COM1 -U flash:w:
 
 # erase firmware from USB MCU
 avrdude.exe -C avrdude.conf -p atmega16u2 -c avr109 -b 57600 -P COM1 -e
+
+# Linux equivalent
+avrdude -p Atmega16u2 -c avr109 -b 57600 -P /dev/ttyACM0 -U flash:w:Firmware.hex
 ```
 
 
