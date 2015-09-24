@@ -33,7 +33,7 @@ With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can 
 **Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
 and some online shops even sell the bigger 32u2 (I've got two of them :D).
 It might be possible that you don't have a 16u2 on your Arduino board, if its a cheap clone.
-HoodLoader2 is not (yet) compatible with Arduino Due. Want Due support? Contact me.
+[HoodLoader2 is not, and will not be compatible with Arduino Due.](https://github.com/NicoHood/HoodLoader2/issues/16)
 
 | 8/16/32u2 Flash | Bootloader (4kb)                               | Program (4/12/28kb)    |
 |:----------------|:-----------------------------------------------|:-----------------------|
