@@ -1,5 +1,7 @@
 With HoodLoader2.0.5 you can now also use the atmega32u4. This means you can combine a Leonardo/Micro with a 2nd IO MCU like a Pro Mini or Nano. This gives you two very powerful MCUs which can perfectly work together. How they interact with each other (Serial, I2C, SPI) is up to you.
 
+**Since the Arduino Nano used baud 57600 as uploading speed and the CDC Bootloader as well it is not possible to use the default Arduino Nano bootloader. Please upgrade the Nano bootloader to the one used by the Arduino Uno board.** This also gives you 3,5kb more flash and faster uploading speed. Burning a new 328 bootloader is nearly the same as described [here](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
+
 ### Connections
 In order to upload programs to a 328 or any other MCU you need to connect a few wires:
 
