@@ -1,6 +1,6 @@
 HoodLoader2 is a __bootloader__ not a firmware. It replaces the standard (DFU for Uno/Mega, CDC for Leonardo/Micro) bootloader with a CDC bootloader + Fast USB-Serial all together.
 
-The CDC bootloader allows to **reprogram the 8/16/32u2/32u4** (USB MCU) while the **Fast USB-Serial bridge** allows to reprogram external microcontrollers (I/O MCU) such as the 328/2560. All MCUs will work with full duplex 2M baudrate, except baud ~~57600~~ 1200(since 2.0.5) which is used for the CDC bootloader!
+The CDC bootloader allows to **reprogram the 8/16/32u2/32u4** (USB MCU) while the **Fast USB-Serial bridge** allows to reprogram external microcontrollers (I/O MCU) such as the 328/2560. All MCUs will work with full duplex 2M baudrate, except baud 57600 which is used for the CDC bootloader!
 
 The original idea was to **flash the 8/16/32u2 with custom programs, also via the Arduino IDE**.
 HoodLoader2 comes with full Arduino compatible USB-Core ([since 1.6.6](https://github.com/arduino/Arduino/pull/3640))
@@ -22,6 +22,7 @@ With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can 
  * Also supports AtMega32u4 (no lock byte support, since 2.0.5)
  * EEPROM programming support for 32u2 only (since 2.0.5)
  * Fixes [garbage byte](https://github.com/arduino/Arduino/pull/3500#issuecomment-136174825)
+ * Baud 57600 used for CDC reprogramming
 * No drivers needed for the HoodLoader2 itself (default Arduino Uno/Mega/Leonardo/Micro drivers)
 * Self flashing sketch to burn the HoodLoader2 with a standalone or 2nd Arduino (modified version from Nick Gammon)
 * [HID Project](https://github.com/NicoHood/HID) compatible
@@ -67,7 +68,6 @@ With HoodLoader 2.0.5 the Arduino Leonardo/Micro can be used as well:
 #### Improvements/Changes compared to old Leonardo Bootloader:
 * Saved BootKey in unproblematic RAMEND
 * Does a full Watchdog reset after reprogramming (no wrong USB clock settings)
-* Changed uploading speed to 1200 instead of 57600
 * Adds Fast USB-Serial for up to 2M full duplex
 * Can program external MCU via pin 4 reset
 * Different reset mechanism
