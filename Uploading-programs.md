@@ -6,8 +6,7 @@ You need to check the **new Serial port** in the IDE.
 To start the 16u2 sketch again short reset once.
 To get Serial Debug output from the 328/2560 you also have to enter bootloader mode again.
 
-**Tip:** When in 16u2 program mode you can select HL2 Uno HID-Bridge and hit upload. The 16u2 will reset, go into bootloader mode and the program will upload to the 328 instead.
-
+**Tip:** When in 16u2 program mode you can select `HoodLoader2 Uno` / `HoodLoader2 Mega 2560` and hit upload. The 16u2 will reset, go into bootloader mode and the program will upload to the 328 instead.
 
 ## Upload sketches to the USB MCU via IDE
 
@@ -50,6 +49,4 @@ avrdude.exe -C avrdude.conf -p atmega16u2 -c avr109 -b 57600 -P COM1 -e
 # Linux equivalent
 avrdude -p Atmega16u2 -c avr109 -b 57600 -P /dev/ttyACM0 -U flash:w:Firmware.hex
 ```
-
-
-And yes, it's correct that **you can have HoodLoader2 and HoodLoader1 running 'at the same time'** since v2 is a real bootloader and v1 'only' a firmware.
+And yes, it's correct that **you can have HoodLoader2 and HoodLoader1 running 'at the same time'** since v2 is a real bootloader and v1 'only' a firmware. HoodLoader1 is depreciated though.
