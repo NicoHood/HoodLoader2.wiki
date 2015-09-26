@@ -12,7 +12,7 @@ and you need a second working Arduino to burn the bootloader again. Normally thi
 * [b) Burn it from any other Arduino with the installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
 * [c) Burn with an ISP (advanced users)](https://github.com/NicoHood/HoodLoader2/wiki/Burning-the-bootloader-via-ISP-%28advanced%29)
 
-Choose b) if you have more than one Arduino laying around. This way you are able to see some debug output. If you only have a single Arduino Uno/Mega option a) is your choice. Burning via ISP is mostly used for developing or for people who already have an ISP set up.
+Choose b) if you have more than one Arduino laying around. This way you are able to see some debug output. If you only have a single Arduino Uno/Mega option a) is your choice. Burning via ISP can be used best for developing or people who already have an ISP set up.
 
 | a) Uno/Mega | b) and c) Uno/Mega/Leonardo/Micro|
 |---|---|
