@@ -81,8 +81,8 @@ lock_bits=0x2F
 ```
 
 #### Use a HoodLoader2 device as ISP
-The 16u2 on the Arduino Uno/Mega dont have a pin 10 broken out. Use pin 4 instead.
-If you use a 32u4 with HoodLoader2 you also want to use Pin4 instead of pin 10.
+The 16u2 on the Arduino Uno/Mega dont have a pin 10 broken out. Use pin 4 as SS instead.
+If you use a 32u4 with HoodLoader2 want to use pin 10.
 
 You need to solder the [4 pin header](https://github.com/NicoHood/HoodLoader2/wiki/4-Pin-Header) for this.
 
