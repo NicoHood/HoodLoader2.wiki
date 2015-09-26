@@ -7,8 +7,6 @@ You can burn the old DFU bootloader again if you want to.
 Then you cannot use your Arduino's 16u2 USB-Serial bridge any more (and programming via USB too)
 and you need a second working Arduino to burn the bootloader again. Normally this should not happen.
 
-HoodLoader2 is not (yet) compatible with Arduino Due. This would require a few bootloader changes and also a more careful installation, due to the 3.3V vs 5V. Contact me if you want Arduino Due support.
-
 **You have three options to burn the new bootloader (choose a if you are unsure):**
 * [a) Burn it with the main MCU (328/2560) on a standalone Arduino Uno/Mega](https://github.com/NicoHood/HoodLoader2/wiki/Installation-sketch-%28standalone-Arduino-Uno-Mega%29)
 * [b) Burn it from any other Arduino with the installation sketch](https://github.com/NicoHood/HoodLoader2/wiki/Burn-the-bootloader-from-another-Arduino)
