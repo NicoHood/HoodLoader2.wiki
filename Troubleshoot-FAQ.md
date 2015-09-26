@@ -12,12 +12,7 @@ As you can see HL2 just moves the USB-Serial into the bootloader section and add
 There is no real disadvantage. The only restriction is that you cannot use baud 57600 for USB-Serial since its used for reprogramming the 16u2.
 
 #####HID Project
-HL2 enables to upload programs to the 16u2. What and how you upload is up to you.
-You still can upload .hex firmwares via avrdude (what you did with a dfu programmer before).
-However Arduino users want a nice IDE integration with a simple upload button.
-Therefore I needed to modify the IDE to be compatible with the new 16u2 chip.
-I've added this to my HID-Project which gives enhanced HID (Keyboard etc) functions.
-This way you can program your 16u2 with custom Arduino IDE sketches and even use the enhanced HID stuff.
+When HL2 was first released the u2 Series was not compatible with the Arduino IDE. Therefor you needed to install the [HID Project](https://github.com/NicoHood/HID). This is no longer needed since with Arduino IDE 1.6.6 the u2 Series is now supported. You still can use the HID Project and its extended HID functions with your HoodLoader2 device.
 
 #####Revert to factory state
 Once a program is loaded to the 16u2 it runs by default. If you want to "revert" this, you can delete the sketch via avrdude.
@@ -62,4 +57,4 @@ Optionally you can use the Teensy drivers as described there.
 
 ##### Found a bug?
 Feel free to [open an issue on github](https://github.com/NicoHood/HoodLoader2/issues) if you have any problems
-or [contact](https://nicohood.wordpress.com/about/) me for any questions!
+or [contact](https://www.nicohood.de) me for any questions!
