@@ -6,7 +6,7 @@ You need to check the **new Serial port** in the IDE.
 To start the 16u2 sketch again short reset once.
 To get Serial Debug output from the 328/2560 you also have to enter bootloader mode again.
 
-**Tip:** When in 16u2 program mode you can select `HoodLoader2 Uno` / `HoodLoader2 Mega 2560` and hit upload. The 16u2 will reset, go into bootloader mode and the program will upload to the 328 instead.
+**Tip:** When in 16u2 program mode you can select `HoodLoader2 Uno` / `HoodLoader2 Mega 2560` and hit upload. The 16u2 will reset, go into bootloader mode and the program will upload to the 328 instead (assuming you have a program with working USB-Core + CDC Serial uploaded to the 16u2). If this trick does not work you need to reset into bootloader mode manually via double reset.
 
 ## Upload sketches to the USB MCU via IDE
 
