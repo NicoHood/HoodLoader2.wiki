@@ -15,6 +15,7 @@
 * [Installing a bootloader in general](https://learn.sparkfun.com/tutorials/installing-an-arduino-bootloader)
 * [IRLremote is also HoodLoader2 compatible](https://github.com/NicoHood/IRLremote)
 * [Hackaday post about HoodLoader2](http://hackaday.com/2014/11/30/using-the-second-microcontroller-on-an-arduino)
+* [Original Fast USB-Serial Implementation by urjaman](https://github.com/urjaman/fast-usbserial)
 * See http://nicohood.wordpress.com/ for more tutorials, projects and contact.
 
 Press
