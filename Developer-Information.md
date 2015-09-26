@@ -1,29 +1,35 @@
 ##How to compile the bootloader
 
-You can compile the bootloader with a Raspberry Pi, Ubuntu or Windows yourself. Everything you need is covered [here (avr-gcc 4.7.2, 4.8.1 and 4.9.2 as well!)](https://github.com/NicoHood/NicoHood.github.io/wiki/How-to-%28cross-%29compile-AVR-programs-with-Raspberry-Pi). See [this tutorial](https://github.com/NicoHood/NicoHood.github.io/wiki/Installing-avr-gcc-4.8.1-and-Arduino-IDE-1.6-on-Raspberry-Pi) on how to get the newer 4.8.1 for raspberry pi and [this tutorial](https://github.com/NicoHood/NicoHood.github.io/wiki/Compiling-with-avr-gcc-4.9.2-under-Windows) to get the newest 4.9.2 for Windows.
+HoodLoader2.0.5 requires AVR-GCC 5.1 with LTO. You can download from [here](
+https://github.com/arduino/Arduino/issues/660#issuecomment-120433193). You better use a Linux PC to recompile the bootloader, that is the simplest way to do it.
 
-HoodLoader2.0.3 compiles with 3958(+2 for Mega) bytes with avr-gcc 4.7.2
-and with 3908(+2 for Mega) bytes with avr-gcc 4.8.1.
 
-####How to use AVR-GCC 5.1 with LTO (required for 2.0.5)
-Download from here:
-https://github.com/arduino/Arduino/issues/660#issuecomment-120433193
+```bash
+# Make sure avr-libc is installed
+sudo apt-get install avr-libc
 
-Add the compiler temporary to your PATH variable before you compile.
+# You can also install avr-gcc 4.8.1, but we need 5.1 anyways.
+sudo apt-get install gcc-avr
+```
+
+Add the avr-gcc 5.1 compiler temporary to your PATH variable before you compile.
+I placed the downloaded folder into ~/bin/
 ```
 PATH=~/bin/pkg-x86_64-unknown-linux-gnu/bin:$PATH
 ```
 Add `-flto -fuse-linker-plugin` to your CC_FLAGS and LD_FLAGS.
 
-Make sure avr-libc is installed
-```bash
-sudo apt-get install avr-libc
-```
+### Old instructions for 2.0.4 or older
+
+You can compile the bootloader with a Raspberry Pi, Ubuntu or Windows yourself. Everything you need is covered [here (avr-gcc 4.7.2, 4.8.1 and 4.9.2 as well!)](https://github.com/NicoHood/NicoHood.github.io/wiki/How-to-%28cross-%29compile-AVR-programs-with-Raspberry-Pi). See [this tutorial](https://github.com/NicoHood/NicoHood.github.io/wiki/Installing-avr-gcc-4.8.1-and-Arduino-IDE-1.6-on-Raspberry-Pi) on how to get the newer 4.8.1 for raspberry pi and [this tutorial](https://github.com/NicoHood/NicoHood.github.io/wiki/Compiling-with-avr-gcc-4.9.2-under-Windows) to get the newest 4.9.2 for Windows.
+
+HoodLoader2.0.3 compiles with 3958(+2 for Mega) bytes with avr-gcc 4.7.2
+and with 3908(+2 for Mega) bytes with avr-gcc 4.8.1.
 
 ##USB PID/VID
 
 The HoodLoader2 itself uses the official Arduinos VID and PID.
-The HID Project and the board definition files uses a special PID but this has nothing to do with the bootloader itself. **See current inf file/boards.txt for more used PIDs**
+The board definition file use a special PID (for the actual 16u2 custom program). But this has nothing to do with the bootloader itself. **See current boards.txt for more used PIDs**
 
 ```
 #define LUFA_VID					0x03EB
