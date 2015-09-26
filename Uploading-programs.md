@@ -26,10 +26,9 @@ If you want to upload a self compiled firmware(.hex file) from for example a LUF
 
 This can also be used to erase the program from your 16u2 if you always want to use it as normal USB-Serial bridge again (always stay in bootloader mode).
 
-A copy of avrdude for windows is already included in *tools/avrdude/*. The libusb0.dll was taken from an Arduino IDE installation.
-You can download the newest avrdude [here](http://download.savannah.gnu.org/releases/avrdude/).
+You can download the newest avrdude [here](http://download.savannah.gnu.org/releases/avrdude/). For Windows you need to put this libusb0.dll from the Arduino IDE into the avrdude folder.
 
-Open a cmd or terminal and try the following code. You can also use the provided *tools/flash.bat* file (windows only) for easier uploading.
+Open a cmd or terminal and try the following code.
 
 ```bash
 # select com port, device and .hex file yourself
