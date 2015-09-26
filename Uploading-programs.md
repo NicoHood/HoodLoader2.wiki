@@ -11,20 +11,13 @@ To get Serial Debug output from the 328/2560 you also have to enter bootloader m
 ## Upload sketches to the USB MCU via IDE
 
 You can now use the 16u2 as normal Arduino USB board like a Leonardo/Micro/Teensy.
-Therefore you need the HID-Project which you should have installed above.
-[Read the how to use section for HoodLoader2 of the HID Project.](https://github.com/NicoHood/HID/tree/Official-Integration#microleonardo--hoodloader2)
-
-Have a look at the examples in the HID Project and check out the [pinout](https://github.com/NicoHood/HoodLoader2#arduino-unomega-16u2-pinout) below.
+You may want to have a look at the [HID Project](https://github.com/NicoHood/HID) for more HID devices.
+Have a look at `avr/examples/` for HoodLoader2 related examples.
 **Keep in mind that the Leds have inverted logic. Writing LOW means turn them on.**
+
 Once you've uploaded your first HoodLoader2 sketch it should switch to a different Serial comport and show up as HoodLoader2 16u2:
 
 ![hoodloader2device](pictures/hoodloader2device.png)
-
-##### Deactivating USB-Core
-If you don't want to use the USB-Core you can also choose under *Tools/USB Core* "No USB functions" to get rid of the USB stuff
-and save the ram for other stuff if you don't need it. You also don't need the HID Project essentially if you don't want to use the USB functions.
-
-**The workaround is no longer needed with version 2.0.1 or newer.**
 
 ## Flash/erase firmwares(.hex files) with avrdude
 
