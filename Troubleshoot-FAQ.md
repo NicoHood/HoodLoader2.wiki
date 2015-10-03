@@ -55,7 +55,7 @@ You can check your version of HL2 [here](https://github.com/NicoHood/HoodLoader2
 Read the driver installation section in the readme carefully again. There is a link on how to install the drivers for Windows 8.1.
 Optionally you can use the Teensy drivers as described there.
 
-####Autoreset disabled/uploading problems under Linux
+#####Autoreset disabled/uploading problems under Linux
 If you need to kill the avrdude process on any error it might happen that the DTR is permanently deactivated for this port (until a reboot). You can only fix this by executing `stty -F /dev/ttyACM0 hupcl` or rebooting.
 See [this](https://github.com/arduino/Arduino/issues/3569) for more information.
 
