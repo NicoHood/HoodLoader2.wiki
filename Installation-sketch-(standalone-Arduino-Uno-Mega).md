@@ -12,7 +12,7 @@ Never change wires when the devices are powered!
 #### 2. Upload the installation sketch
 1. Connect your Arduino to your PC
 2. Select the Arduino Uno/Mega board like you are used to (do not select 16u2).
-3. Open the installation sketch [`Installation_Sketch.ino`](https://github.com/NicoHood/HoodLoader2/blob/master/Installation_Sketch/Installation_Sketch.ino)
+3. Open the installation sketch [`Installation_Sketch.ino`](https://github.com/NicoHood/HoodLoader2/blob/master/avr/examples/Installation_Sketch/Installation_Sketch.ino)
 4. Edit the Settings if needed (for Uno, Mega, 8u2 or 32u2 board for example).
 5. Upload the installation sketch to your Arduino Uno/Mega (Ctrl + U).
 6. Wait until it says "Done uploading". This may take a while.
