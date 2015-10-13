@@ -88,7 +88,7 @@ You need to solder the [4 pin header](https://github.com/NicoHood/HoodLoader2/wi
 
 ###Setup your Arduino as ISP
 1. Select the **Arduino board that acts as ISP** `Tools > Board > Uno/Mega/...`
-2. Upload the **[Arduino as ISP sketch](https://github.com/NicoHood/HoodLoader2/blob/master/examples/ArduinoISP/ArduinoISP.ino)** from HoodLoader2/examples
+2. Upload the **Arduino as ISP sketch** from `examples/Arduino as ISP`
 
 ![ArduinoISP](pictures/ArduinoISP.png)
 
@@ -96,5 +96,5 @@ You need to solder the [4 pin header](https://github.com/NicoHood/HoodLoader2/wi
 
 1. Select under `Tools > Board` the to be flashed Arduino (HoodLoader2 16u2)
 2. In the `Tools > Bootloader` menu  select HoodLoader2 Uno, Mega (or DFU)
-3. In the `Tools > Programmer` menu select Arduino as ISP (8/16/32u2/32u4).
+3. In the `Tools > Programmer` menu select Arduino as ISP.
 4. Hit under `Tools` "Burn Bootloader".
