@@ -38,7 +38,7 @@ Remove the '-master' postfix.
 
 ### 3. Installing Arduino IDE 1.6.6 (or higher)
 Arduino IDE 1.6.6 [added support for the u2 Series](https://github.com/arduino/Arduino/pull/3640).
-You can download it from [here](https://www.arduino.cc/en/Main/Software). Currently you need to download the hourly build to get 1.6.6.
+You can download it from [here](https://www.arduino.cc/en/Main/Software).
 
 You should now have installed the bootloader itself, drivers, HL2 board definitions and the newest IDE.
 **Continue reading with the [getting started page](https://github.com/NicoHood/HoodLoader2/wiki/Getting-started).**
