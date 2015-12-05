@@ -59,6 +59,12 @@ Optionally you can use the Teensy drivers as described there.
 If you need to kill the avrdude process on any error it might happen that the DTR is permanently deactivated for this port (until a reboot). You can only fix this by executing `stty -F /dev/ttyACM0 hupcl` or rebooting.
 See [this](https://github.com/arduino/Arduino/issues/3569) for more information.
 
+#####Uploading fails (with linux and modified VID/PID)
+If you changed the VID or PID it is very likely that the modem manager is opening the device on uploading and blocks it. This can also happen with other boards from other vendors and is a known linux "feature". The best way is to just uninstall the modem manager:
+```bash
+sudo apt-get purge modemmanager
+```
+
 ##### Found a bug?
 Feel free to [open an issue on github](https://github.com/NicoHood/HoodLoader2/issues) if you have any problems
 or [contact](https://www.nicohood.de) me for any questions!
