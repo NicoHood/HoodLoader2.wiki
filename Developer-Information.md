@@ -16,6 +16,7 @@ Add the avr-gcc 5.1 compiler temporary to your PATH variable before you compile.
 I placed the downloaded folder into ~/bin/
 ```
 PATH=~/bin/pkg-x86_64-unknown-linux-gnu/bin:$PATH
+export PATH
 
 # Add "-flto -fuse-linker-plugin" to your CC_FLAGS and LD_FLAGS in the makefile
 # if you want to compile a different project with avr-gcc 5.1 and LTO
