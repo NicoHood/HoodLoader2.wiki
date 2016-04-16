@@ -14,7 +14,7 @@ There is no real disadvantage. The only restriction is that you cannot use baud 
 #####HID Project
 When HL2 was first released the u2 Series was not compatible with the Arduino IDE. Therefor you needed to install the [HID Project](https://github.com/NicoHood/HID). This is no longer needed since with Arduino IDE 1.6.6 the u2 Series is now supported. You still can use the HID Project and its extended HID functions with your HoodLoader2 device.
 
-#####Revert to factory state
+#####Restore stock 16u2 bootloader
 Once a program is loaded to the 16u2 it runs by default. If you want to "revert" this, you can delete the sketch via avrdude.
 This way the bootloader (HL2) runs and you can use the USB-Serial Bridge.
 If this is too complicated for you just upload the RunBootloader example to your Arduino and it will return to the bootloader again every startup.
