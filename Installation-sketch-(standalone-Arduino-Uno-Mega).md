@@ -1,9 +1,9 @@
-This installation method is designed to work with a **single Arduino Uno/Mega**, no special stuff needed.
-To install a bootloader in general you would need an ISP (In system programmer).
+This installation method is designed to work with a **single Arduino Uno/Mega**, no special stuff needed (4 wires, 100nF capacitor).
+To install a bootloader in general you would need an ISP (In System Programmer).
 Most of you (me too) do not own a professional ISP so we will use a trick here.
 
-We use a modified version of Nick Gammon's [Atmega Board Programmmer](https://github.com/nickgammon/arduino_sketches).
-In this case the 328/2560 acts as ISP with a the HoodLoader2.hex preloaded in PROGMEM.
+A modified version of Nick Gammon's [Atmega Board Programmmer](https://github.com/nickgammon/arduino_sketches) is used here.
+In this case the 328/2560 (IO MCU) acts as ISP with a the HoodLoader2.hex preloaded in PROGMEM. It will then flash the 16u2 USB MCU.
 
 #### 1. Prepare your Arduino
 First remove __all__ hardware/wires/usb-cable from your Arduino to ensure nothing is messing up the upload.
