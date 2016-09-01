@@ -14,7 +14,8 @@
  * [HoodLoader2 32u4 usage](https://github.com/NicoHood/HoodLoader2/wiki/HoodLoader2-32u4-Usage)
 * [Examples](https://github.com/NicoHood/HoodLoader2/tree/master/avr/examples)
  * [HID-Project](https://github.com/NicoHood/HID)
- * [HID Bridge (soon)](https://github.com/NicoHood/HoodLoader2/wiki/HID-Bridge)
+ * [Simple HID Bridge](https://github.com/NicoHood/HoodLoader2/tree/master/avr/examples/HID-Bridge)
+ * [USB-Serial](https://github.com/NicoHood/HoodLoader2/blob/master/avr/examples/USB-Serial/USB-Serial.ino)
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ)
 
 **Additional Information**
