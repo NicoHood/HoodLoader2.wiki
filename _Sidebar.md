@@ -16,6 +16,10 @@
  * [HID-Project](https://github.com/NicoHood/HID)
  * [Simple HID Bridge](https://github.com/NicoHood/HoodLoader2/tree/master/avr/examples/HID-Bridge)
  * [USB-Serial](https://github.com/NicoHood/HoodLoader2/blob/master/avr/examples/USB-Serial/USB-Serial.ino)
+ * [Run Bootloader](https://github.com/NicoHood/HoodLoader2/blob/master/avr/examples/RunBootloader/RunBootloader.ino)
+ * [Blink](https://github.com/NicoHood/HoodLoader2/blob/master/avr/examples/Blink/Blink.ino)
+ * [PWM Fade](https://github.com/NicoHood/HoodLoader2/blob/master/avr/examples/PWM_Fade/PWM_Fade.ino)
+ * [Serial Keyboard](https://github.com/NicoHood/HoodLoader2/blob/master/avr/examples/SerialKeyboard/SerialKeyboard.ino)
 * [Troubleshoot/FAQ](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ)
 
 **Additional Information**
