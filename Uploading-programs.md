@@ -8,12 +8,18 @@ To get Serial Debug output from the 328/2560 you also have to enter bootloader m
 
 **Tip:** When in 16u2 program mode(with working USB-Core + CDC Serial) you can select `HoodLoader2 Uno` / `HoodLoader2 Mega 2560` and hit upload. The 16u2 will reset, go into bootloader mode and the program will upload to the 328 instead. If this trick does not work you need to reset into bootloader mode manually via double reset.
 
+Select `HoodLoader2 Uno/Mega` in the boards menu:
+![board_menu_328](pictures/board_menu_328.png)
+
 ## Upload sketches to the USB MCU via IDE
 
 You can now use the 16u2 as normal Arduino USB board like a Leonardo/Micro/Teensy.
 You may want to have a look at the [HID Project](https://github.com/NicoHood/HID) for more HID devices.
 Have a look at `avr/examples/` for HoodLoader2 related examples.
 **Keep in mind that the Leds have inverted logic. Writing LOW means turn them on.**
+
+Select `HoodLoader2 16u2` in the boards menu:
+![board_menu_16u2](pictures/board_menu_16u2.png)
 
 Once you've uploaded your first HoodLoader2 sketch it should switch to a different Serial comport and show up as HoodLoader2 16u2:
 
