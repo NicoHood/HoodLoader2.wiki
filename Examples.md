@@ -1,1 +1,0 @@
-See https://github.com/NicoHood/HoodLoader2/tree/master/examples
