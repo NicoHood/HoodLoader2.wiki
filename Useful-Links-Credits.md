@@ -23,3 +23,4 @@ Press
 
 * [Hackaday](http://hackaday.com/2014/11/30/using-the-second-microcontroller-on-an-arduino/)
 * [Atmel Blog](http://blog.atmel.com/2014/12/01/using-the-power-of-two-mcus-on-an-arduino-board/)
+* [Golem](http://www.golem.de/news/arduino-mit-der-kraft-der-zwei-herzen-1412-110891.html)
