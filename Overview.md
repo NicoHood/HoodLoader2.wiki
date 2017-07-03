@@ -13,7 +13,7 @@ With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can 
 
 ![HoodLoader2](pictures/header.jpg)
 
-###HoodLoader2 features:
+### HoodLoader2 features:
 * Bootloader features:
  * CDC Bootloader for the 8u2/16u2/32u2/32u4 (to upload .hex files via avr-dude/Arduino IDE to the USB MCU)
  * Fast USB-Serial Bridge (to  upload .hex files via avr-dude/Arduino IDE to the 328/2560 I/O MCU)
@@ -28,7 +28,7 @@ With HoodLoader 2.0.5 you are also able to use it for the 32u4, meaning you can 
 * [HID Project](https://github.com/NicoHood/HID) compatible
 * Also see 32u4 improvements/changes below
 
-###8/16/32u2 - Uno/Mega
+### 8/16/32u2 - Uno/Mega
 
 **Normally every Uno/Mega R3 has a 16u2.** Earlier versions had an 8u2
 and some online shops even sell the bigger 32u2 (I've got two of them :D).
@@ -40,11 +40,11 @@ It might be possible that you don't have a 16u2 on your Arduino board, if its a 
 | Before          | DFU Bootloader (via Flip)                      | USB-Serial Firmware    |
 | After           | HoodLoader2 (CDC Bootloader + Fast USB-Serial) | Custom Sketch/Firmware |
 
-####[16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:
+#### [16u2 features/limitations](http://www.atmel.com/devices/atmega16u2.aspx) on a normal Uno/Mega R3:
 * 16kb flash (minus 4kb for the HoodLoader2) (8 for a 8u2, 32 for a 32u2)
 * 500 bytes Ram 8u2 and 16u2 (1000 bytes Ram for a 32u2)
 * 500 bytes EEPROM 8u2 and 16u2 (1000 bytes EEPROM for a 32u2)
-* 4 usable USB Endpoints: CDC Serial, HID, MIDI (not all at once)
+* 4 usable USB Endpoints: CDC Serial(3), HID(1 each), MIDI(2), (combined max 4)
 * 176 bytes DPRAM (ram for USB endpoints, double bank possible)
 * 8 and 16 bit timer
 * 2 status LEDs (PD4 RX + PD5 TX)
@@ -56,7 +56,7 @@ It might be possible that you don't have a 16u2 on your Arduino board, if its a 
 * No analogue pins
 * No USB-Serial bridge at baud 57600 possible, used for CDC self reprogramming
 
-###32u4 - Leonardo/Micro
+### 32u4 - Leonardo/Micro
 
 With HoodLoader 2.0.5 the Arduino Leonardo/Micro can be used as well:
 
