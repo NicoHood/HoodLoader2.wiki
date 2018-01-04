@@ -1,4 +1,4 @@
-#####Disadvantages of HoodLoader2
+##### Disadvantages of HoodLoader2
 People ask if there are any disadvantages with HoodLoader2 (HL2).
 First you have to understand what HL2 actually does and how it works.
 Have a look at the [features](https://github.com/NicoHood/HoodLoader2/wiki/Features-Limitations#hoodloader2-features), especially the table.
@@ -11,10 +11,10 @@ As you can see HL2 just moves the USB-Serial into the bootloader section and add
 
 There is no real disadvantage. The only restriction is that you cannot use baud 57600 for USB-Serial since its used for reprogramming the 16u2.
 
-#####HID Project
+##### HID Project
 When HL2 was first released the u2 Series was not compatible with the Arduino IDE. Therefor you needed to install the [HID Project](https://github.com/NicoHood/HID). This is no longer needed since with Arduino IDE 1.6.6 the u2 Series is now supported. You still can use the HID Project and its extended HID functions with your HoodLoader2 device.
 
-#####Restore stock 16u2 bootloader
+##### Restore stock 16u2 bootloader
 Once a program is loaded to the 16u2 it runs by default. If you want to "revert" this, you can delete the sketch via avrdude.
 This way the bootloader (HL2) runs and you can use the USB-Serial Bridge.
 If this is too complicated for you just upload the [RunBootloader example](https://github.com/NicoHood/HoodLoader2/blob/master/avr/examples/RunBootloader/RunBootloader.ino) to your Arduino and it will return to the bootloader again every startup.
@@ -23,10 +23,10 @@ Once you are in bootloader mode the 16u2 functions the same as the normal USB-Se
 However it is not a real factory reset, it just removed the uploaded program.
 If you ever want to reset your Arduino to its defaults you need to burn the old bootloader. You can do this with the Installation Sketch or an ISP. See the normal hardware installation instruction, just select DFU + USB-Serial as bootloader.
 
-#####Updating to HoodLoader 2.0.5
+##### Updating to HoodLoader 2.0.5
 A few major changes were made (uploading speed, BootKey) so you need to update your bootloader (v2.0.5) and software (IDE 1.6.6+) in order to use the newer features. The HID Project is now optional.
 
-#####Does it work with cheaper clones?
+##### Does it work with cheaper clones?
 Yes it should work the same. It might happen that you do not have a 16u2 chip on your board at all, for the very cheap onces.
 But if you have a 16u2 (sometimes 8u2 or even 32u2) it just works the same.
 It might happen that the [4 pin header](https://github.com/NicoHood/HoodLoader2/wiki/4-Pin-Header) is not broken out or that the [ISP header pins are flipped](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#flipped-isp-header).
@@ -55,11 +55,11 @@ You can check your version of HL2 [here](https://github.com/NicoHood/HoodLoader2
 Read the driver installation section in the readme carefully again. There is a link on how to install the drivers for Windows 8.1.
 Optionally you can use the Teensy drivers as described there.
 
-#####Autoreset disabled/uploading problems under Linux
+##### Autoreset disabled/uploading problems under Linux
 If you need to kill the avrdude process on any error it might happen that the DTR is permanently deactivated for this port (until a reboot). You can only fix this by executing `stty -F /dev/ttyACM0 hupcl` or rebooting.
 See [this](https://github.com/arduino/Arduino/issues/3569) for more information.
 
-#####Uploading fails (with linux and modified VID/PID)
+##### Uploading fails (with linux and modified VID/PID)
 If you changed the VID or PID it is very likely that the modem manager is opening the device on uploading and blocks it. This can also happen with other boards from other vendors and is a known linux "feature". The best way is to just uninstall the modem manager:
 ```bash
 sudo apt-get purge modemmanager
