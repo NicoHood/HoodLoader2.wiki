@@ -1,4 +1,4 @@
-##How to compile the bootloader
+## How to compile the bootloader
 
 HoodLoader2.0.5 requires AVR-GCC 5.1 with LTO. You can download from [here](
 https://github.com/arduino/Arduino/issues/660#issuecomment-120433193). You better use a Linux PC to recompile the bootloader, that is the simplest way to do it.
@@ -29,7 +29,7 @@ You can compile the bootloader with a Raspberry Pi, Ubuntu or Windows yourself. 
 HoodLoader2.0.3 compiles with 3958(+2 for Mega) bytes with avr-gcc 4.7.2
 and with 3908(+2 for Mega) bytes with avr-gcc 4.8.1.
 
-##USB PID/VID
+## USB PID/VID
 
 The HoodLoader2 itself uses the official Arduinos VID and PID.
 The board definition file use a special PID (for the actual 16u2 custom program). But this has nothing to do with the bootloader itself. **See current boards.txt for more used PIDs**
@@ -50,7 +50,7 @@ HoodLoader2atmega8u2.pid.0=0x484E
 HoodLoader2at90usb162.pid.0=0x484F
 ```
 
-##Changes to the Atmega Bootloader Programmer
+## Changes to the Atmega Bootloader Programmer
 
 To upload the HoodLoader2 I used a modification of Nick Gammon's Atmega Bootloader Programmer.
 Instructions can be found [here](http://www.gammon.com.au/forum/?id=11635).
