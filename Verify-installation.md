@@ -1,6 +1,6 @@
 Now your Arduino should be flashed with the new bootloader. If its not correctly installed read the instructions carefully and try again. For more help have a look [here](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ).
 
-###Windows
+### Windows
 
 To check if the installation worked fine open "Devices and Printers" under Windows and right click through the menus as in the picture below. You can also see the HoodLoader2 version (2.0.3 in this case).
 
@@ -8,7 +8,7 @@ See [this](https://github.com/NicoHood/HoodLoader2/wiki/Troubleshoot-FAQ#does-no
 
 ![version](pictures/version.png)
 
-###Linux
+### Linux
 
 ```bash
 # The easiest way to get information about your arduino
