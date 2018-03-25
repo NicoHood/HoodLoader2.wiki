@@ -39,12 +39,11 @@ Open a cmd or terminal and try the following code.
 ```bash
 # select com port, device and .hex file yourself
 # flash new firmware to the USB MCU
-avrdude.exe -C avrdude.conf -p atmega16u2 -c avr109 -b 57600 -P COM1 -U flash:w:HoodLoader1_8.hex
+avrdude.exe -C avrdude.conf -p atmega16u2 -c avr109 -b 1200 -P COM1 -U flash:w:Firmware.hex
+avrdude -p Atmega16u2 -c avr109 -b 1200 -P /dev/ttyACM0 -U flash:w:Firmware.hex
 
 # erase firmware from USB MCU
-avrdude.exe -C avrdude.conf -p atmega16u2 -c avr109 -b 57600 -P COM1 -e
-
-# Linux equivalent
-avrdude -p Atmega16u2 -c avr109 -b 57600 -P /dev/ttyACM0 -U flash:w:Firmware.hex
+avrdude.exe -C avrdude.conf -p atmega16u2 -c avr109 -b 1200 -P COM1 -e
+avrdude -p atmega32u2 -c avr109 -b 1200 -P /dev/ttyACM0 -e
 ```
 And yes, it's correct that **you can have HoodLoader2 and HoodLoader1 running 'at the same time'** since v2 is a real bootloader and v1 'only' a firmware. HoodLoader1 is depreciated though.
