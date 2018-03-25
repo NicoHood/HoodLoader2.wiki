@@ -16,4 +16,4 @@ Choose b) if you have more than one Arduino laying around. This way you are able
 
 | a) Uno/Mega | b) and c) Uno/Mega/Leonardo/Micro|
 |---|---|
-|[[pictures/connections.jpg | width = 250px ]]|[[pictures/ArduinoISP.jpg | width = 250px ]]|
+| [[pictures/connections.jpg \| width = 250px ]] | [[pictures/ArduinoISP.jpg \| width = 250px ]] |
