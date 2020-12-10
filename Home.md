@@ -9,6 +9,6 @@ Everything should be documented properly.
 I always try to make the instructions as clear as possible.
 [Contact me](http://www.nicohood.de) if you have any suggestions or questions.
 
-<a href="https://www.buymeacoffee.com/Mnwg9NrCK" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a>
+<a href="https://www.buymeacoffee.com/nicohood" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: auto !important;width: auto !important;" ></a>
 
 ![header](wiki/pictures/header.jpg)
